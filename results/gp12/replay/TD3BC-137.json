@@ -1,0 +1,127 @@
+{
+  "source": "models/gp12/TD3BC-137.pt",
+  "model": "e8688ddb5158db46280b023dd68bf92b1fc0002f874e0c05456e00771ef5228b",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "TD3BC-137",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.158,
+        "gap": "",
+        "steer": 1.7446,
+        "reversals": 0.0,
+        "pedal": 1.3056,
+        "band5": 0.00119,
+        "fast_s": 8.04,
+        "lock_s": 0.82,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-137",
+          "track": "monza",
+          "at_m": 646,
+          "kmh": 82,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -11,
+          "side": "inside"
+        },
+        {
+          "driver": "TD3BC-137",
+          "track": "monza",
+          "at_m": 675,
+          "kmh": 35,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 18,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "TD3BC-137",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 14.175,
+        "gap": "",
+        "steer": 1.7816,
+        "reversals": 0.0,
+        "pedal": 1.1087,
+        "band5": 0.00044,
+        "fast_s": 7.92,
+        "lock_s": 0.0,
+        "spin_s": 0.44
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-137",
+          "track": "silverstone",
+          "at_m": 835,
+          "kmh": 66,
+          "turn": 3,
+          "type": "opposing",
+          "from_marker_m": 48,
+          "side": "inside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "TD3BC-137",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.631,
+        "gap": "",
+        "steer": 1.4665,
+        "reversals": 0.0,
+        "pedal": 0.8067,
+        "band5": 0.00208,
+        "fast_s": 30.76,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-137",
+          "track": "hungary",
+          "at_m": 2437,
+          "kmh": 91,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 18,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "TD3BC-137",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 114.4,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 3.92442,
+        "steer": 2.1416,
+        "reversals": 0.0,
+        "pedal": 0.7354,
+        "band5": 0.00024,
+        "fast_s": 31.84,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

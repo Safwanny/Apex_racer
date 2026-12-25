@@ -1,0 +1,15 @@
+{
+  "source": "20261217-143859-937321-ppo08/policy.pt",
+  "source_hash": "202d7b57abba841a0e20de3c0afdf2259407824c7ba3694be696bf236bdc9d98",
+  "model": "771cb739f4b0e03711280f4c02d19c0526a4bae274dbdf969b28ed2e755c1b3a",
+  "examples": 9888,
+  "losses": [
+    0.05694401332909621,
+    0.047261034183710526,
+    0.04542749494458865,
+    0.04469278548817033
+  ],
+  "seconds": 1.221,
+  "seed": 42,
+  "finished": true
+}

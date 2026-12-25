@@ -1,0 +1,17 @@
+model,track,kick_m_s,at_m,cuts,outcome,recovery_s,margin_m,legal_s
+cem11,hungary,-0.7,2395.19,0,lap,0.52,0.081,117.96
+cem11,hungary,-0.35,2395.19,0,lap,0.52,0.0984,117.96
+cem11,hungary,0.35,2395.19,0,lap,0.52,0.1342,117.96
+cem11,hungary,0.7,2395.19,0,lap,0.52,0.1572,117.96
+R-flat,hungary,-0.7,2395.89,0,lap,0.52,0.0679,117.76
+R-flat,hungary,-0.35,2395.89,0,lap,0.52,0.0857,117.76
+R-flat,hungary,0.35,2395.89,0,lap,0.52,0.123,117.76
+R-flat,hungary,0.7,2395.89,0,lap,0.52,0.1426,117.76
+R-271,hungary,-0.7,2395.82,1,off track,0.52,-0.0147,
+R-271,hungary,-0.35,2395.82,0,lap,0.52,0.0163,117.44
+R-271,hungary,0.35,2395.82,0,lap,0.52,0.0596,117.44
+R-271,hungary,0.7,2395.82,0,lap,0.52,0.0901,117.44
+R-guard,hungary,-0.7,2395.09,0,lap,0.52,0.086,117.52
+R-guard,hungary,-0.35,2395.09,0,lap,0.52,0.1029,117.52
+R-guard,hungary,0.35,2395.09,0,lap,0.52,0.1439,117.48
+R-guard,hungary,0.7,2395.09,0,lap,0.52,0.1608,117.48

@@ -1,0 +1,116 @@
+{
+  "source": "models/gp12/PPO-42.pt",
+  "model": "29b5de47fb940bb894fafc03d04be38f53af18a3123a60eedb60fddeba0890c9",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "PPO-42",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.172,
+        "gap": "",
+        "steer": 1.7674,
+        "reversals": 0.0,
+        "pedal": 1.1871,
+        "band5": 0.00057,
+        "fast_s": 7.96,
+        "lock_s": 0.645,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "PPO-42",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 76,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "PPO-42",
+          "track": "monza",
+          "at_m": 678,
+          "kmh": 13,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -18,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "PPO-42",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 144.64,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.109,
+        "steer": 1.1783,
+        "reversals": 0.0,
+        "pedal": 0.6954,
+        "band5": 0.00038,
+        "fast_s": 56.92,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "PPO-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.673,
+        "gap": "",
+        "steer": 1.3425,
+        "reversals": 0.0,
+        "pedal": 0.7011,
+        "band5": 0.0027,
+        "fast_s": 26.68,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "PPO-42",
+          "track": "hungary",
+          "at_m": 2439,
+          "kmh": 88,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 20,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "PPO-42",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 118.6,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.73983,
+        "steer": 1.7915,
+        "reversals": 0.0,
+        "pedal": 0.6642,
+        "band5": 0.0003,
+        "fast_s": 30.28,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

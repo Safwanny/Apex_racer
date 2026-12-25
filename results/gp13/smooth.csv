@@ -1,0 +1,4 @@
+model,eligible,trials,ticks,accepted,gains,validation_seconds,validation_steer,validation_room,validation_rev,validation_loss,after_seconds,after_steer,after_room,after_rev,after_loss
+ppo09,13,50,1230752,False,"[0.12, 0.74, 14]",119.19,4.16551,0.12015,0.027689,119.80881,119.12,3.64287,0.11983,0.045802,119.702627
+ppo08,20,50,1235977,False,"[0.12, 0.74, 8]",119.56,4.16808,0.11807,0.029463,129.156141,119.33,3.51477,0.04911,0.031359,127.814277
+il09,0,50,1236258,False,,119.69,4.25425,0.17516,0.0533,124.907037,,,,,

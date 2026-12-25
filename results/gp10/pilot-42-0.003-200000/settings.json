@@ -1,0 +1,1 @@
+{"seed": 42, "cost": 0.003, "steps": 200000, "horizon": 800, "mode": "physics", "checks": 1, "stage": "ppo", "initial": "20261217-185616-590331-il09"}

@@ -1,0 +1,19 @@
+candidate,model,track,test,impulse,at_m,lap,outcome,legal_s,cuts,room,recovery_s,first_cut_m
+drive-repair1,drive,zandvoort,corner,0.7,1319.39,1,off track,,1,-0.03705,2.12,1400
+drive-repair2,drive,zandvoort,corner,0.7,1319.62,1,off track,,1,-0.01557,2.08,1402
+drive-repair3,drive,zandvoort,corner,0.7,1319.66,1,lap,110.8,0,0.0142,2.0,
+drive-repair3,drive,monza,stint,0.0,,1,lap,119.88,0,0.15504,,
+drive-repair3,drive,monza,stint,0.0,,2,lap,114.72,0,0.15312,,
+drive-repair3,drive,monza,launch,-4.5,112.86,1,lap,120.0,0,0.14607,0.96,
+drive-repair3,drive,monza,launch,4.5,112.86,1,lap,120.04,0,0.15907,0.96,
+drive-repair3,drive,silverstone,stint,0.0,,1,lap,136.36,0,1.26746,,
+drive-repair3,drive,silverstone,stint,0.0,,2,lap,132.72,0,1.25363,,
+drive-repair3,drive,silverstone,launch,-4.5,111.35,1,lap,136.36,0,1.25533,0.96,
+drive-repair3,drive,silverstone,launch,4.5,111.35,1,lap,136.4,0,1.24368,0.96,
+drive-repair3,drive,hungary,stint,0.0,,1,lap,118.52,0,0.16282,,
+drive-repair3,drive,hungary,stint,0.0,,2,lap,114.28,0,0.17632,,
+drive-repair3,drive,hungary,corner,-0.7,2395.56,1,lap,118.48,0,0.12859,0.52,
+drive-repair3,drive,hungary,corner,0.7,2395.56,1,lap,118.48,0,0.19709,0.52,
+drive-repair3,drive,zandvoort,stint,0.0,,1,lap,110.84,0,0.0744,,
+drive-repair3,drive,zandvoort,stint,0.0,,2,lap,107.48,0,0.06651,,
+drive-repair3,drive,zandvoort,corner,-0.7,1319.66,1,lap,111.32,0,0.50341,2.08,

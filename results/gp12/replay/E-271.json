@@ -1,0 +1,156 @@
+{
+  "source": "models/gp12/E-271.pt",
+  "model": "9e9c0f74fcec71bafc3016f1d9a6224967e6d321eb8475ebbab585a60872e390",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "E-271",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 4,
+        "progress": 11.188,
+        "gap": "",
+        "steer": 0.9201,
+        "reversals": 0.0,
+        "pedal": 1.0767,
+        "band5": 0.00104,
+        "fast_s": 69.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "E-271",
+          "track": "monza",
+          "at_m": 648,
+          "kmh": 73,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -9,
+          "side": "inside"
+        },
+        {
+          "driver": "E-271",
+          "track": "monza",
+          "at_m": 678,
+          "kmh": 87,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -18,
+          "side": "inside"
+        },
+        {
+          "driver": "E-271",
+          "track": "monza",
+          "at_m": 722,
+          "kmh": 64,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": 26,
+          "side": "outside"
+        },
+        {
+          "driver": "E-271",
+          "track": "monza",
+          "at_m": 1858,
+          "kmh": 93,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": -5,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "E-271",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 138.16,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 2.31043,
+        "steer": 1.9672,
+        "reversals": 0.0,
+        "pedal": 0.9052,
+        "band5": 0.00025,
+        "fast_s": 59.08,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "E-271",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 40.679,
+        "gap": "",
+        "steer": 1.7105,
+        "reversals": 0.0,
+        "pedal": 1.0239,
+        "band5": 0.00033,
+        "fast_s": 32.0,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "E-271",
+          "track": "hungary",
+          "at_m": 1782,
+          "kmh": 110,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": -13,
+          "side": "inside"
+        },
+        {
+          "driver": "E-271",
+          "track": "hungary",
+          "at_m": 2405,
+          "kmh": 94,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": -14,
+          "side": "inside"
+        },
+        {
+          "driver": "E-271",
+          "track": "hungary",
+          "at_m": 2435,
+          "kmh": 95,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 16,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "E-271",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 113.16,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 2.79797,
+        "steer": 2.7258,
+        "reversals": 0.0,
+        "pedal": 0.9057,
+        "band5": 0.00012,
+        "fast_s": 34.8,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

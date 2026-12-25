@@ -1,0 +1,10 @@
+{
+  "start": "b71698d44f4204bac6ca05a00c736c2b232f64ecb0c56afb7cdc3b761afbe7a5",
+  "model": "2431176a69649f55d590677bd4f0317429c90335c169c6187fe258612dc7415b",
+  "matched": [
+    true,
+    true
+  ],
+  "selected": 51200,
+  "trained": 1024000
+}

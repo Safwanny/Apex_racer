@@ -1,0 +1,42 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 1.0246711609031032,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.278539+00:00",
+  "registration": {
+    "geo_id": "at-1969",
+    "nominal_m": 4326,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Spielberg.csv",
+    "median_alignment_error_m": 1.107,
+    "max_alignment_error_m": 4.569,
+    "start_reference": "https://www.fia.com/sites/default/files/doc_3_-_2022_austrian_grand_prix_-_event_notes_-_circuit_map_v2.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 10,
+    "latitude": 47.22004717521339,
+    "longitude": 14.765223209858936,
+    "length_scale": 1.004049118489284
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8863/5747.png",
+      "sha256": "b45d606299d6636eeb64221cfaaf42c3ad84cb8f719e7e09a836ac42dff004b1"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8863/5748.png",
+      "sha256": "6c0b6a61a8e1e2831cbbf0b52953eb2c8df76658831e3aeac9a3742c0681d779"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8864/5747.png",
+      "sha256": "5a75f7b402ee6aca8017343a44f9f46d108477f34fb88fbeb827ac1d7ebcae44"
+    }
+  ],
+  "raw_min_m": 676.8037310099018,
+  "raw_max_m": 741.0835327687752,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 677.6477306891998,
+  "range_m": 63.5,
+  "max_abs_grade_pct": 11.34381577043631,
+  "note": "Relative terrain before bridge clearance"
+}

@@ -1,0 +1,128 @@
+{
+  "source": "models/gp12/Deep-42.pt",
+  "model": "6cdc860b32c47bcf2e13b46efadc432d18348929c0177173b42f31c9173edbba",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "Deep-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.36,
+        "gap": "",
+        "steer": 2.0603,
+        "reversals": 0.0,
+        "pedal": 0.6494,
+        "band5": 0.00123,
+        "fast_s": 8.76,
+        "lock_s": 1.155,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Deep-42",
+          "track": "monza",
+          "at_m": 658,
+          "kmh": 134,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 1,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "Deep-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.315,
+        "gap": "",
+        "steer": 1.129,
+        "reversals": 0.0,
+        "pedal": 0.5941,
+        "band5": 0.0007,
+        "fast_s": 2.76,
+        "lock_s": 2.33,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Deep-42",
+          "track": "silverstone",
+          "at_m": 313,
+          "kmh": 71,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 12,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "Deep-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 13.663,
+        "gap": "",
+        "steer": 1.488,
+        "reversals": 0.0,
+        "pedal": 0.5931,
+        "band5": 0.00099,
+        "fast_s": 7.88,
+        "lock_s": 1.705,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Deep-42",
+          "track": "hungary",
+          "at_m": 599,
+          "kmh": 140,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -14,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "Deep-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.489,
+        "gap": "",
+        "steer": 3.254,
+        "reversals": 0.0,
+        "pedal": 0.7494,
+        "band5": 0.00106,
+        "fast_s": 1.88,
+        "lock_s": 1.61,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Deep-42",
+          "track": "zandvoort",
+          "at_m": 234,
+          "kmh": 114,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -20,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

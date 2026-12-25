@@ -1,0 +1,61 @@
+{
+  "algorithm": "sac11",
+  "seed": 271,
+  "il": "5b0fac8ebfd2ac99ca3e49ea3eb1820d208d10fa2c39ee32cb737acbc48bd788",
+  "history": [
+    {
+      "ticks": 25600,
+      "elapsed": 2.3763557380007114,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 16.52,
+          "fraction": 0.11168
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 68.12,
+          "fraction": 0.55689
+        },
+        "zandvoort": {
+          "legal": true,
+          "seconds": 119.60000000000001,
+          "fraction": 1.0005
+        },
+        "silverstone": {
+          "legal": true,
+          "seconds": 145.52,
+          "fraction": 1.00012
+        }
+      }
+    },
+    {
+      "ticks": 51200,
+      "elapsed": 4.566403706005076,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 16.4,
+          "fraction": 0.11186
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 67.32000000000001,
+          "fraction": 0.55661
+        },
+        "zandvoort": {
+          "legal": true,
+          "seconds": 117.60000000000001,
+          "fraction": 1.00046
+        },
+        "silverstone": {
+          "legal": true,
+          "seconds": 143.72,
+          "fraction": 1.00017
+        }
+      }
+    }
+  ],
+  "finished": true,
+  "selected": 25600
+}

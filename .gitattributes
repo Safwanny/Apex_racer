@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.pt binary
+*.json text eol=lf
+*.lock text eol=lf
+*.zip binary
+*.npz binary
+events.out.tfevents.* binary

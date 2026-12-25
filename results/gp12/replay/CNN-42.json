@@ -1,0 +1,138 @@
+{
+  "source": "models/gp12/CNN-42.pt",
+  "model": "406ba373569b4c75e1394664a8a4ceb4ca6afa2ce71491f558e1bca7f2acf5b3",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "CNN-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 10.65,
+        "gap": "",
+        "steer": 5.3967,
+        "reversals": 0.0,
+        "pedal": 0.5795,
+        "band5": 0.00203,
+        "fast_s": 8.88,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "CNN-42",
+          "track": "monza",
+          "at_m": 617,
+          "kmh": 236,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -40,
+          "side": "inside"
+        },
+        {
+          "driver": "CNN-42",
+          "track": "monza",
+          "at_m": 665,
+          "kmh": 214,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 8,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "CNN-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.472,
+        "gap": "",
+        "steer": 3.387,
+        "reversals": 0.0,
+        "pedal": 0.4495,
+        "band5": 0.00132,
+        "fast_s": 3.64,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "CNN-42",
+          "track": "silverstone",
+          "at_m": 322,
+          "kmh": 164,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 21,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "CNN-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 13.953,
+        "gap": "",
+        "steer": 3.2353,
+        "reversals": 0.0,
+        "pedal": 0.5784,
+        "band5": 0.0028,
+        "fast_s": 8.44,
+        "lock_s": 0.36,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "CNN-42",
+          "track": "hungary",
+          "at_m": 611,
+          "kmh": 201,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -2,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "CNN-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.723,
+        "gap": "",
+        "steer": 4.3383,
+        "reversals": 0.0,
+        "pedal": 0.7448,
+        "band5": 0.00021,
+        "fast_s": 2.28,
+        "lock_s": 0.505,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "CNN-42",
+          "track": "zandvoort",
+          "at_m": 244,
+          "kmh": 166,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -10,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

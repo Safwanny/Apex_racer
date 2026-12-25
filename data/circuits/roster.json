@@ -1,0 +1,611 @@
+{
+  "austria": {
+    "name": "Red Bull Ring",
+    "tum": "Spielberg",
+    "geo": "at-1969",
+    "length_m": 4326,
+    "turns": 10,
+    "split": "training",
+    "race_start_lon_lat": [
+      14.7652232,
+      47.2200472
+    ],
+    "heading_deg": 164.84,
+    "first_bend": "R",
+    "first_bend_m": 340,
+    "shift_m": -7.7,
+    "map": "https://www.fia.com/sites/default/files/doc_3_-_2022_austrian_grand_prix_-_event_notes_-_circuit_map_v2.pdf#page=2",
+    "marker_pt": [
+      376.92,
+      487.69
+    ],
+    "map_scale_pt_per_m": 0.356633,
+    "max_outside_diagram_m": 2.3,
+    "turn_m": [
+      341,
+      908,
+      1289,
+      2096,
+      2285,
+      2654,
+      2945,
+      3125,
+      3686,
+      3899
+    ]
+  },
+  "bahrain": {
+    "name": "Bahrain International",
+    "tum": "Sakhir",
+    "geo": "bh-2002",
+    "length_m": 5412,
+    "turns": 15,
+    "split": "training",
+    "race_start_lon_lat": [
+      50.5105175,
+      26.0326788
+    ],
+    "heading_deg": -87.44,
+    "first_bend": "R",
+    "first_bend_m": 468,
+    "shift_m": 101.1,
+    "map": "https://www.fia.com/system/files/decision-document/2025_bahrain_grand_prix_-_event_notes_-_circuit_map_v4.pdf#page=2",
+    "marker_pt": [
+      98.46,
+      386.15
+    ],
+    "map_scale_pt_per_m": 0.41831,
+    "max_outside_diagram_m": 3.5,
+    "turn_m": [
+      469,
+      574,
+      676,
+      1279,
+      1534,
+      1630,
+      1753,
+      2011,
+      2362,
+      2464,
+      3193,
+      3607,
+      3856,
+      4669,
+      4759
+    ]
+  },
+  "barcelona": {
+    "name": "Barcelona-Catalunya",
+    "tum": "Catalunya",
+    "geo": "es-1991",
+    "length_m": 4657,
+    "turns": 14,
+    "split": "training",
+    "race_start_lon_lat": [
+      2.2612725,
+      41.5700949
+    ],
+    "heading_deg": 122.41,
+    "first_bend": "R",
+    "first_bend_m": 726,
+    "shift_m": -8.0,
+    "map": "https://www.fia.com/system/files/decision-document/2025_spanish_grand_prix_-_race_director_event_notes_-_circuit_map_pit_lane_quarantine_zone_and_red_zones.pdf#page=3",
+    "marker_pt": [
+      376.92,
+      426.15
+    ],
+    "map_scale_pt_per_m": 0.396063,
+    "max_outside_diagram_m": 1.9,
+    "turn_m": [
+      725,
+      830,
+      1094,
+      1649,
+      2015,
+      2246,
+      2430,
+      2529,
+      2811,
+      3369,
+      3528,
+      3663,
+      3957,
+      4260
+    ]
+  },
+  "monza": {
+    "name": "Monza",
+    "tum": "Monza",
+    "geo": "it-1922",
+    "length_m": 5793,
+    "turns": 11,
+    "split": "validation",
+    "race_start_lon_lat": [
+      9.2811512,
+      45.6186647
+    ],
+    "heading_deg": -84.1,
+    "first_bend": "R",
+    "first_bend_m": 655,
+    "shift_m": -36.1,
+    "map": "https://www.fia.com/system/files/decision-document/2025_italian_grand_prix_-_event_notes_-_circuit_map_pit_lane_emergency_exit_map_quarantine_zone_and_red_zones.pdf#page=2",
+    "marker_pt": [
+      110.77,
+      560.0
+    ],
+    "map_scale_pt_per_m": 0.266478,
+    "max_outside_diagram_m": 5.8,
+    "turn_m": [
+      657,
+      696,
+      1176,
+      1863,
+      1914,
+      2274,
+      2607,
+      3672,
+      3813,
+      3867,
+      5025
+    ]
+  },
+  "suzuka": {
+    "name": "Suzuka",
+    "tum": "Suzuka",
+    "geo": "jp-1962",
+    "length_m": 5807,
+    "turns": 18,
+    "split": "training",
+    "race_start_lon_lat": [
+      136.5407432,
+      34.8429014
+    ],
+    "heading_deg": 50.42,
+    "first_bend": "R",
+    "first_bend_m": 397,
+    "shift_m": 65.8,
+    "map": "https://www.fia.com/system/files/decision-document/2025_japanese_grand_prix_-_event_notes_-_circuit_map_pit_lane_quarantine_and_red_zone.pdf#page=2",
+    "marker_pt": [
+      472.31,
+      618.46
+    ],
+    "map_scale_pt_per_m": 0.282918,
+    "max_outside_diagram_m": 2.5,
+    "turn_m": [
+      396,
+      507,
+      759,
+      918,
+      1077,
+      1254,
+      1545,
+      1986,
+      2166,
+      2442,
+      2631,
+      2883,
+      3516,
+      3678,
+      4691,
+      5141,
+      5225,
+      5381
+    ]
+  },
+  "spa": {
+    "name": "Spa-Francorchamps",
+    "tum": "Spa",
+    "geo": "be-1925",
+    "length_m": 7004,
+    "turns": 19,
+    "split": "training",
+    "race_start_lon_lat": [
+      5.9651718,
+      50.4440614
+    ],
+    "heading_deg": -119.71,
+    "first_bend": "R",
+    "first_bend_m": 272,
+    "shift_m": -24.8,
+    "map": "https://www.fia.com/system/files/decision-document/2025_belgian_grand_prix_-_event_notes_-_circuit_map_pit_lane_emergency_exits_quarantine_zone_and_red_zones.pdf#page=2",
+    "marker_pt": [
+      240.0,
+      261.54
+    ],
+    "map_scale_pt_per_m": 0.281105,
+    "max_outside_diagram_m": 3.5,
+    "turn_m": [
+      274,
+      928,
+      1033,
+      1150,
+      2296,
+      2391,
+      2517,
+      2964,
+      3228,
+      3708,
+      3939,
+      4398,
+      4545,
+      4761,
+      4896,
+      5070,
+      5772,
+      6084,
+      6699
+    ]
+  },
+  "silverstone": {
+    "name": "Silverstone",
+    "tum": "Silverstone",
+    "geo": "gb-1948",
+    "length_m": 5891,
+    "turns": 18,
+    "split": "validation",
+    "race_start_lon_lat": [
+      -1.0223559,
+      52.0691627
+    ],
+    "heading_deg": -52.59,
+    "first_bend": "R",
+    "first_bend_m": 301,
+    "shift_m": -16.0,
+    "map": "https://www.fia.com/system/files/decision-document/2025_british_grand_prix_-_event_notes_-_circuit_map_v2.pdf#page=2",
+    "marker_pt": [
+      193.85,
+      470.77
+    ],
+    "map_scale_pt_per_m": 0.254473,
+    "max_outside_diagram_m": 2.7,
+    "turn_m": [
+      301,
+      520,
+      787,
+      931,
+      1147,
+      1909,
+      2080,
+      2430,
+      2976,
+      3525,
+      3624,
+      3777,
+      3942,
+      4074,
+      4947,
+      5412,
+      5514,
+      5661
+    ]
+  },
+  "austin": {
+    "name": "Circuit of the Americas",
+    "tum": "Austin",
+    "geo": "us-2012",
+    "length_m": 5513,
+    "turns": 20,
+    "split": "unseen",
+    "race_start_lon_lat": [
+      -97.6399379,
+      30.1319498
+    ],
+    "heading_deg": 38.02,
+    "first_bend": "L",
+    "first_bend_m": 361,
+    "shift_m": -33.8,
+    "map": "https://www.fia.com/system/files/decision-document/2025_united_states_grand_prix_-_event_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_quarantine_zone_map_red_zones_map.pdf#page=2",
+    "marker_pt": [
+      224.62,
+      761.54
+    ],
+    "map_scale_pt_per_m": 0.353217,
+    "max_outside_diagram_m": 2.2,
+    "turn_m": [
+      361,
+      655,
+      850,
+      982,
+      1087,
+      1186,
+      1438,
+      1624,
+      1704,
+      1905,
+      2295,
+      3504,
+      3720,
+      3825,
+      4011,
+      4218,
+      4335,
+      4464,
+      4767,
+      5070
+    ]
+  },
+  "hungary": {
+    "name": "Hungaroring",
+    "tum": "Budapest",
+    "geo": "hu-1986",
+    "length_m": 4381,
+    "turns": 14,
+    "split": "validation",
+    "race_start_lon_lat": [
+      19.248517,
+      47.5788641
+    ],
+    "heading_deg": -141.74,
+    "first_bend": "R",
+    "first_bend_m": 613,
+    "shift_m": -252.7,
+    "map": "https://www.fia.com/system/files/decision-document/2025_hungarian_grand_prix_-_event_notes_-_circuit_map_pit_lane_emergency_exits_map_quarantine_zone_and_red_zones.pdf#page=2",
+    "marker_pt": [
+      264.62,
+      666.15
+    ],
+    "map_scale_pt_per_m": 0.423208,
+    "max_outside_diagram_m": 3.6,
+    "turn_m": [
+      613,
+      1105,
+      1324,
+      1795,
+      2077,
+      2371,
+      2419,
+      2569,
+      2743,
+      2935,
+      3121,
+      3526,
+      3790,
+      4073
+    ]
+  },
+  "mexico": {
+    "name": "Hermanos Rodriguez",
+    "tum": "MexicoCity",
+    "geo": "mx-1962",
+    "length_m": 4304,
+    "turns": 17,
+    "split": "training",
+    "race_start_lon_lat": [
+      -99.0927401,
+      19.4060217
+    ],
+    "heading_deg": 8.2,
+    "first_bend": "R",
+    "first_bend_m": 999,
+    "shift_m": 169.3,
+    "map": "https://www.fia.com/system/files/decision-document/2025_mexico_city_grand_prix_-_event_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_quarantine_zone_area.pdf#page=2",
+    "marker_pt": [
+      133.85,
+      578.46
+    ],
+    "map_scale_pt_per_m": 0.367778,
+    "max_outside_diagram_m": 3.2,
+    "turn_m": [
+      998,
+      1073,
+      1126,
+      1816,
+      1894,
+      2035,
+      2389,
+      2497,
+      2596,
+      2755,
+      2869,
+      3430,
+      3622,
+      3667,
+      3721,
+      3805,
+      3934
+    ]
+  },
+  "interlagos": {
+    "name": "Interlagos",
+    "tum": "SaoPaulo",
+    "geo": "br-1940",
+    "length_m": 4309,
+    "turns": 15,
+    "split": "unseen",
+    "race_start_lon_lat": [
+      -46.6997955,
+      -23.7041857
+    ],
+    "heading_deg": 74.93,
+    "first_bend": "L",
+    "first_bend_m": 270,
+    "shift_m": 51.8,
+    "map": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf#page=2",
+    "marker_pt": [
+      155.38,
+      589.23
+    ],
+    "map_scale_pt_per_m": 0.477472,
+    "max_outside_diagram_m": 2.7,
+    "turn_m": [
+      269,
+      368,
+      572,
+      1323,
+      1485,
+      1971,
+      2076,
+      2256,
+      2364,
+      2676,
+      2889,
+      3183,
+      3312,
+      3594,
+      3936
+    ]
+  },
+  "abudhabi": {
+    "name": "Yas Marina",
+    "tum": "YasMarina",
+    "geo": "ae-2009",
+    "length_m": 5281,
+    "turns": 16,
+    "split": "training",
+    "race_start_lon_lat": [
+      54.6053177,
+      24.469951
+    ],
+    "heading_deg": -8.1,
+    "first_bend": "L",
+    "first_bend_m": 280,
+    "shift_m": -14.9,
+    "map": "https://www.fia.com/system/files/decision-document/2025_abu_dhabi_grand_prix_-_event_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_quarantine_zone_and_red_zones.pdf#page=2",
+    "marker_pt": [
+      358.46,
+      506.15
+    ],
+    "map_scale_pt_per_m": 0.309876,
+    "max_outside_diagram_m": 6.7,
+    "turn_m": [
+      279,
+      516,
+      762,
+      951,
+      1332,
+      2544,
+      2610,
+      2766,
+      3646,
+      4060,
+      4243,
+      4363,
+      4495,
+      4759,
+      4837,
+      5005
+    ]
+  },
+  "hockenheim": {
+    "name": "Hockenheimring",
+    "tum": "Hockenheim",
+    "geo": "de-1932",
+    "length_m": 4574,
+    "turns": 17,
+    "split": "unseen",
+    "race_start_lon_lat": [
+      8.5657184,
+      49.3279439
+    ],
+    "heading_deg": -115.79,
+    "first_bend": "R",
+    "first_bend_m": 259,
+    "shift_m": 21.2,
+    "map": "https://www.fia.com/sites/default/files/doc_1_-_2019_german_grand_prix_-_circuit_map.pdf#page=2",
+    "marker_pt": [
+      236.92,
+      723.08
+    ],
+    "map_scale_pt_per_m": 0.380191,
+    "max_outside_diagram_m": 2.7,
+    "turn_m": [
+      255,
+      807,
+      867,
+      939,
+      1428,
+      2075,
+      2525,
+      2807,
+      2900,
+      2996,
+      3329,
+      3476,
+      3770,
+      3881,
+      3989,
+      4082,
+      4268
+    ]
+  },
+  "qatar": {
+    "name": "Lusail",
+    "tum": null,
+    "geo": "qa-2004",
+    "length_m": 5419,
+    "turns": 16,
+    "split": "training",
+    "race_start_lon_lat": [
+      51.4497101,
+      25.4890293
+    ],
+    "heading_deg": -118.93,
+    "first_bend": "R",
+    "first_bend_m": 535,
+    "shift_m": -6.1,
+    "map": "https://www.fia.com/system/files/decision-document/2025_qatar_grand_prix_-_event_notes_-_circuit_map._pit_lane_drawing_emergency_exits_map_ers_battery_containment_area_red_zones_map.pdf#page=2",
+    "marker_pt": [
+      158.46,
+      523.08
+    ],
+    "map_scale_pt_per_m": 0.34055,
+    "max_outside_diagram_m": 9.9,
+    "turn_m": [
+      534,
+      819,
+      1059,
+      1476,
+      1653,
+      1935,
+      2352,
+      2526,
+      2668,
+      2926,
+      3244,
+      3505,
+      3718,
+      3931,
+      4285,
+      4723
+    ]
+  },
+  "zandvoort": {
+    "name": "Zandvoort",
+    "tum": "Zandvoort",
+    "geo": "nl-1948",
+    "length_m": 4259,
+    "turns": 14,
+    "split": "validation",
+    "race_start_lon_lat": [
+      4.5414856,
+      52.3898755
+    ],
+    "heading_deg": -67.48,
+    "first_bend": "R",
+    "first_bend_m": 255,
+    "shift_m": 177.8,
+    "map": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf#page=2",
+    "marker_pt": [
+      129.23,
+      383.08
+    ],
+    "map_scale_pt_per_m": 0.505434,
+    "max_outside_diagram_m": 6.0,
+    "turn_m": [
+      254,
+      581,
+      719,
+      965,
+      1145,
+      1319,
+      1595,
+      1931,
+      2138,
+      2429,
+      3004,
+      3085,
+      3397,
+      3649
+    ]
+  }
+}

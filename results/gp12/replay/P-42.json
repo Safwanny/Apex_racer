@@ -1,0 +1,248 @@
+{
+  "source": "models/gp12/P-42.pt",
+  "model": "646b2fa42cbc58e9ec402ba914f0a506ae507574df6b943fa721ac5d0eb58754",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "P-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 4,
+        "progress": 11.175,
+        "gap": "",
+        "steer": 1.9922,
+        "reversals": 0.0,
+        "pedal": 2.1109,
+        "band5": 0.00124,
+        "fast_s": 8.16,
+        "lock_s": 0.0,
+        "spin_s": 1.005
+      },
+      "crossings": [
+        {
+          "driver": "P-42",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 82,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "P-42",
+          "track": "monza",
+          "at_m": 675,
+          "kmh": 91,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 18,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "monza",
+          "at_m": 717,
+          "kmh": 81,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": 21,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "monza",
+          "at_m": 767,
+          "kmh": 78,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": 71,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "P-42",
+        "track": "silverstone",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 84.613,
+        "gap": "",
+        "steer": 3.0778,
+        "reversals": 0.0,
+        "pedal": 1.0617,
+        "band5": 0.0018,
+        "fast_s": 61.08,
+        "lock_s": 0.71,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "P-42",
+          "track": "silverstone",
+          "at_m": 4985,
+          "kmh": 115,
+          "turn": 15,
+          "type": "other bend",
+          "from_marker_m": 38,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "silverstone",
+          "at_m": 5706,
+          "kmh": 129,
+          "turn": 18,
+          "type": "other bend",
+          "from_marker_m": 45,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "P-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 8,
+        "progress": 31.327,
+        "gap": "",
+        "steer": 1.742,
+        "reversals": 0.0,
+        "pedal": 1.21,
+        "band5": 0.00031,
+        "fast_s": 35.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 1372,
+          "kmh": 145,
+          "turn": 3,
+          "type": "other bend",
+          "from_marker_m": 48,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 1786,
+          "kmh": 138,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": -9,
+          "side": "inside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 1847,
+          "kmh": 137,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": 52,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 2394,
+          "kmh": 95,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": 23,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 2436,
+          "kmh": 110,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 17,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 2748,
+          "kmh": 98,
+          "turn": 9,
+          "type": "opposing",
+          "from_marker_m": 5,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 3151,
+          "kmh": 130,
+          "turn": 11,
+          "type": "other bend",
+          "from_marker_m": 30,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "hungary",
+          "at_m": 3776,
+          "kmh": 87,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": -14,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "P-42",
+        "track": "zandvoort",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 32.794,
+        "gap": "",
+        "steer": 2.8317,
+        "reversals": 0.0,
+        "pedal": 1.0248,
+        "band5": 0.00013,
+        "fast_s": 38.44,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "P-42",
+          "track": "zandvoort",
+          "at_m": 1397,
+          "kmh": 208,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": 78,
+          "side": "outside"
+        },
+        {
+          "driver": "P-42",
+          "track": "zandvoort",
+          "at_m": 3465,
+          "kmh": 117,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": 68,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

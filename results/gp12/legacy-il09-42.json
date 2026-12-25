@@ -1,0 +1,15 @@
+{
+  "source": "20261217-185616-590331-il09/policy.pt",
+  "source_hash": "49b53c07e20913f02354ecfbcd975b9abbb9fa63eab2a7ab71eae1ddf984993f",
+  "model": "996d29b2e00b05fbabc86cca5afa9c160cddca3243d29e35404377af1d487424",
+  "examples": 9888,
+  "losses": [
+    0.013723721067665272,
+    0.01237018655949426,
+    0.01205487755461804,
+    0.011918319515811586
+  ],
+  "seconds": 1.067,
+  "seed": 42,
+  "finished": true
+}

@@ -1,0 +1,50 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 1.0059796210971796,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.639338+00:00",
+  "registration": {
+    "geo_id": "be-1925",
+    "nominal_m": 7004,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Spa.csv",
+    "median_alignment_error_m": 0.679,
+    "max_alignment_error_m": 5.386,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_belgian_grand_prix_-_event_notes_-_circuit_map_pit_lane_emergency_exits_quarantine_zone_and_red_zones.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 19,
+    "latitude": 50.44406139804183,
+    "longitude": 5.9651717946269125,
+    "length_scale": 1.0020880320402303
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8463/5524.png",
+      "sha256": "9488e5675cb3bc9b007a3ce7c662d483cc5cf0749105c6aed81f30490afb976f"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8463/5525.png",
+      "sha256": "e37d5b4f3a79055d657b0e0dac40c2c0a18dd8410fdb8cecfc3d9d87e480e146"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8464/5525.png",
+      "sha256": "68d80d902d2e1db5a6d09a03248b3e15b2c255c1ddd4128ce0cc814da9dde609"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8464/5526.png",
+      "sha256": "e1c5f8d46af912ee74b42aa7d9ae1b5427402aa2a8e3f26ca61691699c16bef5"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8463/5526.png",
+      "sha256": "98b7c1c346b7d198776a8c810410ea165982ccd1816d225b96bad392c5957f54"
+    }
+  ],
+  "raw_min_m": 364.1368962217037,
+  "raw_max_m": 471.1452863191353,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 367.53858483301264,
+  "range_m": 102.2,
+  "max_abs_grade_pct": 14.64585504118124,
+  "note": "Relative terrain before bridge clearance"
+}

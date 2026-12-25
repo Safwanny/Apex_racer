@@ -1,0 +1,116 @@
+{
+  "source": "models/gp12/TD3-42.pt",
+  "model": "eed056691516a23dec10f177d9e4663270ad7a9b2d08c3069e1a3604030fd521",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "TD3-42",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.175,
+        "gap": "",
+        "steer": 1.5757,
+        "reversals": 0.0,
+        "pedal": 1.1745,
+        "band5": 0.00043,
+        "fast_s": 7.88,
+        "lock_s": 0.695,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3-42",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 75,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "TD3-42",
+          "track": "monza",
+          "at_m": 679,
+          "kmh": 3,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -17,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "TD3-42",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 146.52,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 8.50118,
+        "steer": 1.1324,
+        "reversals": 0.0,
+        "pedal": 0.6699,
+        "band5": 0.00095,
+        "fast_s": 56.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "TD3-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.702,
+        "gap": "",
+        "steer": 1.3241,
+        "reversals": 0.0,
+        "pedal": 0.6729,
+        "band5": 0.00063,
+        "fast_s": 26.12,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3-42",
+          "track": "hungary",
+          "at_m": 2440,
+          "kmh": 87,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 21,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "TD3-42",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 120.36,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 9.33866,
+        "steer": 1.8932,
+        "reversals": 0.0,
+        "pedal": 0.6543,
+        "band5": 0.00034,
+        "fast_s": 29.76,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

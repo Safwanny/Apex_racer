@@ -1,0 +1,128 @@
+{
+  "sources": {
+    "il11.pt": "2159c21ab3332da8617198502895cac2e2d1a3097b7d8ef7c4831a04b21e5756",
+    "cem11.json": "11fcc73625be474b8bc15ab74f33cf53641c8603ee8d01b4ce4548709711d069",
+    "data12.py": "7f8fd77f7a243d4d278bbf269ecc72bd79c62fd52a17013578528f2d437307d4",
+    "austria.npz": "a1c68c49bd4a4f369852af807c224ff628e7ec3eb64f1c69395d6a58da6642b8",
+    "bahrain.npz": "3967e6b3cd3ad68250fe5ce5ee9d5c7eb36f0a4d4f5032b99e153092a854a158",
+    "barcelona.npz": "1e33c6c403759d08ad987ef54705789c512dca4c21dba647a8c715da44696de8",
+    "suzuka.npz": "badb15e55485277a51f4acaf0b8a03c8b88f5c58110655fa21c39efb52936eaa",
+    "spa.npz": "64167cf7e397896615f2ed6e5fc17f903c765383b2b2569d47c24d51d38b6e1d",
+    "mexico.npz": "6e609ee1f7ffa0bfbf89ca8c58daab02766d53a28ffc6b94e50b1fee48ea5330",
+    "abudhabi.npz": "0e1c1b7eddf8c92ae093810441ba441e45a892c7f0d773f2e2afd186d136dacb",
+    "qatar.npz": "a7995115a24c6c0239294ba6cabc844bcdced51a6355df61c950ef38872a2f8c"
+  },
+  "sha256": "b27be22285267ed2b8a6218368d133131114cdd6ef463f959e4455b490b1aef2",
+  "seed": 42,
+  "window": 32,
+  "stages": [
+    {
+      "blend": 1.0,
+      "ticks": 36000,
+      "windows": {
+        "austria": 134,
+        "bahrain": 138,
+        "barcelona": 139,
+        "suzuka": 139,
+        "spa": 139,
+        "mexico": 139,
+        "abudhabi": 140,
+        "qatar": 139
+      },
+      "resets_on_error": {
+        "austria": 8,
+        "bahrain": 2,
+        "barcelona": 0,
+        "suzuka": 0,
+        "spa": 1,
+        "mexico": 0,
+        "abudhabi": 0,
+        "qatar": 2
+      }
+    },
+    {
+      "blend": 0.6,
+      "ticks": 20000,
+      "windows": {
+        "austria": 74,
+        "bahrain": 76,
+        "barcelona": 77,
+        "suzuka": 77,
+        "spa": 76,
+        "mexico": 77,
+        "abudhabi": 77,
+        "qatar": 77
+      },
+      "resets_on_error": {
+        "austria": 5,
+        "bahrain": 2,
+        "barcelona": 0,
+        "suzuka": 0,
+        "spa": 2,
+        "mexico": 0,
+        "abudhabi": 0,
+        "qatar": 1
+      }
+    },
+    {
+      "blend": 0.2,
+      "ticks": 20000,
+      "windows": {
+        "austria": 75,
+        "bahrain": 77,
+        "barcelona": 77,
+        "suzuka": 77,
+        "spa": 75,
+        "mexico": 77,
+        "abudhabi": 77,
+        "qatar": 75
+      },
+      "resets_on_error": {
+        "austria": 3,
+        "bahrain": 1,
+        "barcelona": 0,
+        "suzuka": 0,
+        "spa": 3,
+        "mexico": 0,
+        "abudhabi": 0,
+        "qatar": 2
+      }
+    },
+    {
+      "blend": 0.0,
+      "ticks": 20000,
+      "windows": {
+        "austria": 74,
+        "bahrain": 76,
+        "barcelona": 77,
+        "suzuka": 77,
+        "spa": 74,
+        "mexico": 76,
+        "abudhabi": 77,
+        "qatar": 76
+      },
+      "resets_on_error": {
+        "austria": 3,
+        "bahrain": 1,
+        "barcelona": 0,
+        "suzuka": 0,
+        "spa": 3,
+        "mexico": 1,
+        "abudhabi": 0,
+        "qatar": 2
+      }
+    }
+  ],
+  "samples": 93920,
+  "teachers": {
+    "austria": "cem11",
+    "bahrain": "cem11",
+    "barcelona": "cem11",
+    "suzuka": "cem11",
+    "spa": "cem11",
+    "mexico": "cem11",
+    "abudhabi": "cem11",
+    "qatar": "cem11"
+  },
+  "seconds": 8.66
+}

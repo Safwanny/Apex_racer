@@ -1,0 +1,248 @@
+{
+  "source": "models/gp12/Dagger-42.pt",
+  "model": "81ca0227dae5f28a9960ee971f5247e6941803af65479446028cf799824330f5",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "Dagger-42",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 9,
+        "progress": 11.167,
+        "gap": "",
+        "steer": 1.0694,
+        "reversals": 0.0,
+        "pedal": 1.0997,
+        "band5": 0.00145,
+        "fast_s": 68.44,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 77,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 677,
+          "kmh": 89,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -19,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 717,
+          "kmh": 70,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": 21,
+          "side": "outside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 1856,
+          "kmh": 100,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": -7,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 2257,
+          "kmh": 111,
+          "turn": 6,
+          "type": "other bend",
+          "from_marker_m": -17,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 2347,
+          "kmh": 122,
+          "turn": 6,
+          "type": "other bend",
+          "from_marker_m": 73,
+          "side": "outside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 2665,
+          "kmh": 130,
+          "turn": 7,
+          "type": "other bend",
+          "from_marker_m": 58,
+          "side": "outside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 3855,
+          "kmh": 136,
+          "turn": 10,
+          "type": "opposing",
+          "from_marker_m": -12,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "monza",
+          "at_m": 3917,
+          "kmh": 135,
+          "turn": 10,
+          "type": "opposing",
+          "from_marker_m": 50,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "Dagger-42",
+        "track": "silverstone",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 16.057,
+        "gap": "",
+        "steer": 3.0584,
+        "reversals": 0.01679,
+        "pedal": 0.9601,
+        "band5": 0.00021,
+        "fast_s": 59.96,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Dagger-42",
+          "track": "silverstone",
+          "at_m": 946,
+          "kmh": 55,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": 15,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "Dagger-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 5,
+        "progress": 24.823,
+        "gap": "",
+        "steer": 1.9248,
+        "reversals": 0.0,
+        "pedal": 1.0544,
+        "band5": 0.00045,
+        "fast_s": 33.88,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Dagger-42",
+          "track": "hungary",
+          "at_m": 1087,
+          "kmh": 96,
+          "turn": 2,
+          "type": "other bend",
+          "from_marker_m": -18,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "hungary",
+          "at_m": 1785,
+          "kmh": 114,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "hungary",
+          "at_m": 2360,
+          "kmh": 85,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": -11,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "hungary",
+          "at_m": 2403,
+          "kmh": 92,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": -16,
+          "side": "inside"
+        },
+        {
+          "driver": "Dagger-42",
+          "track": "hungary",
+          "at_m": 2436,
+          "kmh": 98,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 17,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "Dagger-42",
+        "track": "zandvoort",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 81.57,
+        "gap": "",
+        "steer": 2.9314,
+        "reversals": 0.0,
+        "pedal": 0.9626,
+        "band5": 0.0003,
+        "fast_s": 35.88,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Dagger-42",
+          "track": "zandvoort",
+          "at_m": 3474,
+          "kmh": 119,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": 77,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

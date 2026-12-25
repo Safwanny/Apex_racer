@@ -1,0 +1,29 @@
+{
+  "driver": "ppo08",
+  "steps": 100000000,
+  "training": [
+    "austria",
+    "bahrain",
+    "barcelona",
+    "suzuka",
+    "spa",
+    "mexico",
+    "abudhabi",
+    "qatar"
+  ],
+  "validation": [
+    "monza",
+    "silverstone",
+    "hungary",
+    "zandvoort"
+  ],
+  "unseen": [
+    "austin",
+    "interlagos",
+    "hockenheim"
+  ],
+  "horizon": 800,
+  "mode": "physics",
+  "seed": 42,
+  "clean": true
+}

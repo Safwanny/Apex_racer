@@ -1,0 +1,115 @@
+{
+  "source": "runs/20261217-143859-937321-ppo08/policy.pt",
+  "model": "202d7b57abba841a0e20de3c0afdf2259407824c7ba3694be696bf236bdc9d98",
+  "driver": "ppo08",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "base-ppo08",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 11.771,
+        "gap": "",
+        "steer": 35.0898,
+        "reversals": 7.58749,
+        "pedal": 2.6674,
+        "band5": 0.4418,
+        "fast_s": 70.0,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "base-ppo08",
+          "track": "monza",
+          "at_m": 682,
+          "kmh": 60,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -14,
+          "side": "inside"
+        },
+        {
+          "driver": "base-ppo08",
+          "track": "monza",
+          "at_m": 1898,
+          "kmh": 84,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": -16,
+          "side": "inside"
+        },
+        {
+          "driver": "base-ppo08",
+          "track": "monza",
+          "at_m": 3723,
+          "kmh": 118,
+          "turn": 8,
+          "type": "opposing",
+          "from_marker_m": 51,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "base-ppo08",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 137.28,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.65877,
+        "steer": 37.5618,
+        "reversals": 7.411,
+        "pedal": 2.4487,
+        "band5": 0.52735,
+        "fast_s": 62.12,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "base-ppo08",
+        "track": "hungary",
+        "outcome": "lap",
+        "legal_s": 119.48,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.28857,
+        "steer": 34.4004,
+        "reversals": 6.78152,
+        "pedal": 1.721,
+        "band5": 0.39015,
+        "fast_s": 27.56,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "base-ppo08",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 111.08,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 0.90843,
+        "steer": 32.518,
+        "reversals": 6.51075,
+        "pedal": 2.0397,
+        "band5": 0.46751,
+        "fast_s": 31.96,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

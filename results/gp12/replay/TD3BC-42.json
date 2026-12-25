@@ -1,0 +1,268 @@
+{
+  "source": "models/gp12/TD3BC-42.pt",
+  "model": "ccf29a5d2449fc75e1c9f258c35a7e58a47c0cede1ac7e3a192f2cbfd783989c",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "TD3BC-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 9,
+        "progress": 11.562,
+        "gap": "",
+        "steer": 1.76,
+        "reversals": 0.0,
+        "pedal": 1.0613,
+        "band5": 0.00631,
+        "fast_s": 43.76,
+        "lock_s": 1.175,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 670,
+          "kmh": 63,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 13,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 1855,
+          "kmh": 138,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": -8,
+          "side": "inside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 1892,
+          "kmh": 101,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": -22,
+          "side": "inside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 1934,
+          "kmh": 84,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": 20,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 2319,
+          "kmh": 125,
+          "turn": 6,
+          "type": "other bend",
+          "from_marker_m": 45,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 2637,
+          "kmh": 124,
+          "turn": 7,
+          "type": "other bend",
+          "from_marker_m": 30,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 3716,
+          "kmh": 127,
+          "turn": 8,
+          "type": "opposing",
+          "from_marker_m": 44,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 3848,
+          "kmh": 148,
+          "turn": 10,
+          "type": "opposing",
+          "from_marker_m": -19,
+          "side": "inside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "monza",
+          "at_m": 3896,
+          "kmh": 134,
+          "turn": 10,
+          "type": "opposing",
+          "from_marker_m": 29,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "TD3BC-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 13.656,
+        "gap": "",
+        "steer": 2.3605,
+        "reversals": 0.0,
+        "pedal": 1.1722,
+        "band5": 0.0004,
+        "fast_s": 9.08,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-42",
+          "track": "silverstone",
+          "at_m": 804,
+          "kmh": 90,
+          "turn": 3,
+          "type": "opposing",
+          "from_marker_m": 17,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "TD3BC-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 14.265,
+        "gap": "",
+        "steer": 1.8652,
+        "reversals": 0.0,
+        "pedal": 1.0963,
+        "band5": 0.00097,
+        "fast_s": 12.28,
+        "lock_s": 0.0,
+        "spin_s": 0.685
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-42",
+          "track": "hungary",
+          "at_m": 625,
+          "kmh": 77,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 12,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "hungary",
+          "at_m": 1132,
+          "kmh": 105,
+          "turn": 2,
+          "type": "other bend",
+          "from_marker_m": 27,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "hungary",
+          "at_m": 1204,
+          "kmh": 62,
+          "turn": "",
+          "type": "unmatched",
+          "from_marker_m": "",
+          "side": ""
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "TD3BC-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 5,
+        "progress": 6.369,
+        "gap": "",
+        "steer": 5.1191,
+        "reversals": 0.0,
+        "pedal": 0.9592,
+        "band5": 0.0012,
+        "fast_s": 15.36,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3BC-42",
+          "track": "zandvoort",
+          "at_m": 271,
+          "kmh": 75,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 17,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "zandvoort",
+          "at_m": 747,
+          "kmh": 76,
+          "turn": 3,
+          "type": "opposing",
+          "from_marker_m": 28,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "zandvoort",
+          "at_m": 1226,
+          "kmh": 204,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": 81,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "zandvoort",
+          "at_m": 1359,
+          "kmh": 195,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": 40,
+          "side": "outside"
+        },
+        {
+          "driver": "TD3BC-42",
+          "track": "zandvoort",
+          "at_m": 1577,
+          "kmh": 166,
+          "turn": 7,
+          "type": "other bend",
+          "from_marker_m": -18,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

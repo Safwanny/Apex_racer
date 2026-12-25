@@ -1,0 +1,238 @@
+{
+  "source": "models/gp12/P-137.pt",
+  "model": "b6d131941ab07f239745dd26f0b9fd283b67efdcc977a1b1f42fa897801f171d",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "P-137",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 11.218,
+        "gap": "",
+        "steer": 1.7067,
+        "reversals": 0.0,
+        "pedal": 2.3328,
+        "band5": 0.0032,
+        "fast_s": 8.2,
+        "lock_s": 0.0,
+        "spin_s": 0.53
+      },
+      "crossings": [
+        {
+          "driver": "P-137",
+          "track": "monza",
+          "at_m": 650,
+          "kmh": 82,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -7,
+          "side": "inside"
+        },
+        {
+          "driver": "P-137",
+          "track": "monza",
+          "at_m": 673,
+          "kmh": 93,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 16,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "monza",
+          "at_m": 719,
+          "kmh": 91,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": 23,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "P-137",
+        "track": "silverstone",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 16.018,
+        "gap": "",
+        "steer": 1.8775,
+        "reversals": 0.0,
+        "pedal": 0.9694,
+        "band5": 0.00018,
+        "fast_s": 61.44,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "P-137",
+          "track": "silverstone",
+          "at_m": 944,
+          "kmh": 48,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": 13,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "silverstone",
+          "at_m": 3653,
+          "kmh": 136,
+          "turn": 11,
+          "type": "opposing",
+          "from_marker_m": 29,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "silverstone",
+          "at_m": 5709,
+          "kmh": 130,
+          "turn": 18,
+          "type": "other bend",
+          "from_marker_m": 48,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "P-137",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 7,
+        "progress": 40.759,
+        "gap": "",
+        "steer": 1.7839,
+        "reversals": 0.0,
+        "pedal": 1.1956,
+        "band5": 0.00133,
+        "fast_s": 35.28,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 1786,
+          "kmh": 139,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": -9,
+          "side": "inside"
+        },
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 1844,
+          "kmh": 135,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": 49,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 2395,
+          "kmh": 98,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": -24,
+          "side": "inside"
+        },
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 2437,
+          "kmh": 111,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 18,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 2738,
+          "kmh": 95,
+          "turn": 9,
+          "type": "opposing",
+          "from_marker_m": -5,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 3149,
+          "kmh": 128,
+          "turn": 11,
+          "type": "other bend",
+          "from_marker_m": 28,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "hungary",
+          "at_m": 3773,
+          "kmh": 93,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": -17,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "P-137",
+        "track": "zandvoort",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 32.729,
+        "gap": "",
+        "steer": 2.8134,
+        "reversals": 0.0,
+        "pedal": 1.0412,
+        "band5": 0.00018,
+        "fast_s": 38.04,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "P-137",
+          "track": "zandvoort",
+          "at_m": 1394,
+          "kmh": 206,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": 75,
+          "side": "outside"
+        },
+        {
+          "driver": "P-137",
+          "track": "zandvoort",
+          "at_m": 3469,
+          "kmh": 120,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": 72,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

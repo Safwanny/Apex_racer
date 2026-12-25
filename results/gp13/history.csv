@@ -1,0 +1,71 @@
+model,opponent,paired,wins,ties,gap,attempts,cuts,failed,source
+mpc07,cem11,15,0,0,4.20852,15,0,,results/gp08/baseline/suite.csv
+ppo100,cem11,15,0,0,10.30362,15,0,,results/gp08/baseline/suite.csv
+ppo07,cem11,14,0,0,9.07605,15,1,mexico,results/gp08/baseline/suite.csv
+final08,cem11,13,1,0,1.40724,15,4,monza austin,results/gp08/final/suite.csv
+ppo08,cem11,13,1,0,1.61745,15,4,monza austin,results/gp08/trained/suite.csv
+il08,cem11,10,0,0,4.98732,15,7,monza austin hungary interlagos qatar,results/gp08/trained/suite.csv
+mpc08,cem11,15,0,0,2.79551,15,0,,results/gp09/mpc08/suite.csv
+early09,cem11,12,1,0,1.35682,15,4,austin hungary hockenheim,results/gp09/post/early/suite.csv
+final09,cem11,11,10,0,-1.43655,15,9,monza austin hungary hockenheim,results/gp09/post/final/suite.csv
+il09,cem11,14,0,0,3.03853,15,1,hungary,results/gp09/post/il/suite.csv
+smooth08,cem11,7,6,0,-1.18908,15,17,austria monza spa silverstone austin hungary hockenheim zandvoort,results/gp09/smooth08/suite.csv
+cem10,cem11,15,0,0,0.96263,15,0,,results/gp10/deployed/suite.csv
+cem11,cem11,15,0,15,0.0,15,0,,results/gp11/cem11/suite.csv
+il11,cem11,0,0,0,,4,19,monza silverstone hungary zandvoort,results/gp11/il11/suite.csv
+mpc11,cem11,15,0,0,0.58699,15,0,,results/gp11/mpc11/suite.csv
+ppo11,cem11,0,0,0,,4,19,monza silverstone hungary zandvoort,results/gp11/ppo11/suite.csv
+sac11,cem11,0,0,0,,4,18,monza silverstone hungary zandvoort,results/gp11/sac11/suite.csv
+td311,cem11,0,0,0,,4,18,monza silverstone hungary zandvoort,results/gp11/td311/suite.csv
+B-137,cem11,0,0,0,,4,16,monza silverstone hungary zandvoort,results/gp12/laps.csv
+B-271,cem11,0,0,0,,4,16,monza silverstone hungary zandvoort,results/gp12/laps.csv
+B-42,cem11,0,0,0,,4,15,monza silverstone hungary zandvoort,results/gp12/laps.csv
+CNN-42,cem11,0,0,0,,4,5,monza silverstone hungary zandvoort,results/gp12/laps.csv
+Dagger-42,cem11,0,0,0,,4,16,monza silverstone hungary zandvoort,results/gp12/laps.csv
+Deep-42,cem11,0,0,0,,4,4,monza silverstone hungary zandvoort,results/gp12/laps.csv
+E-137,cem11,2,0,0,3.94543,4,5,monza hungary,results/gp12/laps.csv
+E-271,cem11,2,0,0,2.5542,4,7,monza hungary,results/gp12/laps.csv
+E-42,cem11,2,0,0,7.59603,4,3,monza hungary,results/gp12/laps.csv
+F-42,cem11,0,0,0,,4,15,monza silverstone hungary zandvoort,results/gp12/laps.csv
+FT-42,cem11,0,0,0,,4,16,monza silverstone hungary zandvoort,results/gp12/laps.csv
+Fixed-42,cem11,0,0,0,,4,21,monza silverstone hungary zandvoort,results/gp12/laps.csv
+GRU-42,cem11,0,0,0,,4,4,monza silverstone hungary zandvoort,results/gp12/laps.csv
+LSTM-42,cem11,0,0,0,,4,4,monza silverstone hungary zandvoort,results/gp12/laps.csv
+M-42,cem11,0,0,0,,4,13,monza silverstone hungary zandvoort,results/gp12/laps.csv
+MLP-42,cem11,0,0,0,,4,4,monza silverstone hungary zandvoort,results/gp12/laps.csv
+P-137,cem11,0,0,0,,4,15,monza silverstone hungary zandvoort,results/gp12/laps.csv
+P-271,cem11,0,0,0,,4,24,monza silverstone hungary zandvoort,results/gp12/laps.csv
+P-42,cem11,0,0,0,,4,16,monza silverstone hungary zandvoort,results/gp12/laps.csv
+PPO-137,cem11,2,0,0,7.72794,4,3,monza hungary,results/gp12/laps.csv
+PPO-271,cem11,2,0,0,8.39088,4,4,monza hungary,results/gp12/laps.csv
+PPO-42,cem11,2,0,0,7.42442,4,3,monza hungary,results/gp12/laps.csv
+PrivPPO-137,cem11,2,0,0,7.72794,4,3,monza hungary,results/gp12/laps.csv
+PrivPPO-271,cem11,2,0,0,8.50799,4,4,monza hungary,results/gp12/laps.csv
+PrivPPO-42,cem11,2,0,0,7.4096,4,3,monza hungary,results/gp12/laps.csv
+R-137,cem11,15,15,0,-0.36157,15,0,,results/gp12/laps.csv
+R-271,cem11,15,15,0,-0.36644,15,0,,results/gp12/laps.csv
+R-42,cem11,15,15,0,-0.22196,15,0,,results/gp12/laps.csv
+R-flat,cem11,15,12,0,-0.10218,15,0,,results/gp12/laps.csv
+R-guard,cem11,15,15,0,-0.31669,15,0,,results/gp12/laps.csv
+Rate0.1-42,cem11,0,0,0,,4,22,monza silverstone hungary zandvoort,results/gp12/laps.csv
+SAC-137,cem11,3,0,0,9.4683,4,2,monza,results/gp12/laps.csv
+SAC-271,cem11,2,0,0,8.20446,4,3,monza hungary,results/gp12/laps.csv
+SAC-42,cem11,2,0,0,9.63065,4,2,monza hungary,results/gp12/laps.csv
+Smooth-42,cem11,0,0,0,,4,16,monza silverstone hungary zandvoort,results/gp12/laps.csv
+T-42,cem11,0,0,0,,4,13,monza silverstone hungary zandvoort,results/gp12/laps.csv
+TD3-137,cem11,3,0,0,8.58794,4,1,monza,results/gp12/laps.csv
+TD3-271,cem11,2,0,0,7.5516,4,3,monza hungary,results/gp12/laps.csv
+TD3-42,cem11,2,0,0,8.91992,4,3,monza hungary,results/gp12/laps.csv
+TD3BC-137,cem11,1,0,0,3.92442,4,4,monza silverstone hungary,results/gp12/laps.csv
+TD3BC-271,cem11,0,0,0,,4,12,monza silverstone hungary zandvoort,results/gp12/laps.csv
+TD3BC-42,cem11,0,0,0,,4,18,monza silverstone hungary zandvoort,results/gp12/laps.csv
+Wide-42,cem11,0,0,0,,4,4,monza silverstone hungary zandvoort,results/gp12/laps.csv
+X-137,cem11,2,0,0,6.55749,4,5,monza hungary,results/gp12/laps.csv
+X-271,cem11,2,0,0,6.9795,4,5,monza hungary,results/gp12/laps.csv
+X-42,cem11,2,0,0,7.7313,4,3,monza hungary,results/gp12/laps.csv
+base-il09,cem11,3,0,0,3.26264,4,1,hungary,results/gp12/laps.csv
+base-ppo08,cem11,3,0,0,1.28526,4,3,monza,results/gp12/laps.csv
+base-ppo09,cem11,2,2,0,-1.47062,4,5,monza hungary,results/gp12/laps.csv
+legacy-il09-42,cem11,2,0,0,1.59582,4,2,monza hungary,results/gp12/laps.csv
+legacy-ppo08-42,cem11,3,0,0,1.2187,4,4,monza,results/gp12/laps.csv
+legacy-ppo09-42,cem11,1,1,0,-1.21445,4,5,monza hungary zandvoort,results/gp12/laps.csv

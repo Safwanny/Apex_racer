@@ -1,0 +1,308 @@
+{
+  "source": "models/gp12/Rate0.1-42.pt",
+  "model": "c6079473ac14406ad7b81df58281488a64d2ba4c318fecb6cd25b6035a63f3db",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "Rate0.1-42",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 9,
+        "progress": 11.18,
+        "gap": "",
+        "steer": 1.182,
+        "reversals": 0.0,
+        "pedal": 1.2018,
+        "band5": 0.00203,
+        "fast_s": 68.64,
+        "lock_s": 0.0,
+        "spin_s": 0.305
+      },
+      "crossings": [
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 648,
+          "kmh": 79,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -9,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 675,
+          "kmh": 90,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 18,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 718,
+          "kmh": 77,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": 22,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 1858,
+          "kmh": 102,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": -5,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 1908,
+          "kmh": 56,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": -6,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 2352,
+          "kmh": 128,
+          "turn": 6,
+          "type": "other bend",
+          "from_marker_m": 78,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 2655,
+          "kmh": 128,
+          "turn": 7,
+          "type": "other bend",
+          "from_marker_m": 48,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 3852,
+          "kmh": 145,
+          "turn": 10,
+          "type": "opposing",
+          "from_marker_m": -15,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "monza",
+          "at_m": 3910,
+          "kmh": 133,
+          "turn": 10,
+          "type": "opposing",
+          "from_marker_m": 43,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "Rate0.1-42",
+        "track": "silverstone",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 62.051,
+        "gap": "",
+        "steer": 2.5859,
+        "reversals": 0.0,
+        "pedal": 1.0058,
+        "band5": 0.00015,
+        "fast_s": 61.24,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Rate0.1-42",
+          "track": "silverstone",
+          "at_m": 3655,
+          "kmh": 133,
+          "turn": 11,
+          "type": "opposing",
+          "from_marker_m": 31,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "silverstone",
+          "at_m": 5711,
+          "kmh": 135,
+          "turn": 18,
+          "type": "other bend",
+          "from_marker_m": 50,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "Rate0.1-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 8,
+        "progress": 31.229,
+        "gap": "",
+        "steer": 1.7608,
+        "reversals": 0.0,
+        "pedal": 1.2085,
+        "band5": 0.00071,
+        "fast_s": 35.12,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 1368,
+          "kmh": 142,
+          "turn": 3,
+          "type": "other bend",
+          "from_marker_m": 44,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 1782,
+          "kmh": 127,
+          "turn": 4,
+          "type": "other bend",
+          "from_marker_m": -13,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 2361,
+          "kmh": 92,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 2397,
+          "kmh": 97,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": -22,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 2437,
+          "kmh": 107,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 18,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 2733,
+          "kmh": 90,
+          "turn": 9,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 3139,
+          "kmh": 126,
+          "turn": 11,
+          "type": "other bend",
+          "from_marker_m": 18,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "hungary",
+          "at_m": 3782,
+          "kmh": 86,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": -8,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "Rate0.1-42",
+        "track": "zandvoort",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 13.5,
+        "gap": "",
+        "steer": 3.0418,
+        "reversals": 0.0,
+        "pedal": 1.046,
+        "band5": 0.00014,
+        "fast_s": 37.92,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Rate0.1-42",
+          "track": "zandvoort",
+          "at_m": 575,
+          "kmh": 84,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -6,
+          "side": "inside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "zandvoort",
+          "at_m": 1397,
+          "kmh": 207,
+          "turn": 6,
+          "type": "opposing",
+          "from_marker_m": 78,
+          "side": "outside"
+        },
+        {
+          "driver": "Rate0.1-42",
+          "track": "zandvoort",
+          "at_m": 3473,
+          "kmh": 122,
+          "turn": 13,
+          "type": "other bend",
+          "from_marker_m": 76,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

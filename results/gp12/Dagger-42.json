@@ -1,0 +1,138 @@
+{
+  "start": "b71698d44f4204bac6ca05a00c736c2b232f64ecb0c56afb7cdc3b761afbe7a5",
+  "selected": 2,
+  "stages": [
+    {
+      "stage": 1,
+      "validation": {
+        "zandvoort": {
+          "legal": false,
+          "seconds": 9.6,
+          "fraction": 0.06481
+        },
+        "monza": {
+          "legal": false,
+          "seconds": 15.040000000000001,
+          "fraction": 0.11182
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 15.280000000000001,
+          "fraction": 0.143
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 19.96,
+          "fraction": 0.13692
+        }
+      },
+      "elapsed": 0.674
+    },
+    {
+      "stage": 2,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 15.200000000000001,
+          "fraction": 0.11167
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 26.44,
+          "fraction": 0.16057
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 27.0,
+          "fraction": 0.24823
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 95.68,
+          "fraction": 0.8157
+        }
+      },
+      "elapsed": 1.615
+    },
+    {
+      "stage": 3,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 7.2,
+          "fraction": 0.03739
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 15.96,
+          "fraction": 0.14402
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 18.0,
+          "fraction": 0.13311
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 20.36,
+          "fraction": 0.13752
+        }
+      },
+      "elapsed": 2.331
+    },
+    {
+      "stage": 4,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 15.120000000000001,
+          "fraction": 0.11091
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 26.52,
+          "fraction": 0.16098
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 27.0,
+          "fraction": 0.24807
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 39.0,
+          "fraction": 0.32825
+        }
+      },
+      "elapsed": 3.029
+    },
+    {
+      "stage": 5,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 15.24,
+          "fraction": 0.11191
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 16.2,
+          "fraction": 0.14465
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 17.84,
+          "fraction": 0.13177
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 20.36,
+          "fraction": 0.13737
+        }
+      },
+      "elapsed": 3.695
+    }
+  ],
+  "model": "81ca0227dae5f28a9960ee971f5247e6941803af65479446028cf799824330f5",
+  "finished": true
+}

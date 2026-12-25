@@ -1,0 +1,43 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.9773001214317049,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.422308+00:00",
+  "registration": {
+    "geo_id": "es-1991",
+    "nominal_m": 4657,
+    "centre": "Bacinger",
+    "rotation_rad": 0.0,
+    "widths": "Catalunya.csv",
+    "median_alignment_error_m": 0.535,
+    "max_alignment_error_m": 44.072,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_spanish_grand_prix_-_race_director_event_notes_-_circuit_map_pit_lane_quarantine_zone_and_red_zones.pdf#page=3",
+    "first_bend": "R",
+    "numbered_turns": 14,
+    "estimated_width_fraction": 0.0593,
+    "latitude": 41.57009488011176,
+    "longitude": 2.2612725417243364,
+    "length_scale": 1.0021929751656031
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8294/6108.png",
+      "sha256": "9283eeecc996dd959e0a346a072ff8432d75c4fa1af8ca6d470fc6792ab31b12"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8294/6107.png",
+      "sha256": "914509db1fa6307e7142247e992a97d5b8e1169d50f26c799f92e73df564de0f"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8295/6108.png",
+      "sha256": "ead30d252791b339745b2c281f7a1854873698f8521a780079d87cb0dc37f4dc"
+    }
+  ],
+  "raw_min_m": 112.50273832697036,
+  "raw_max_m": 145.77439172185416,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 114.23251048093674,
+  "range_m": 29.6,
+  "max_abs_grade_pct": 7.278079031566648,
+  "note": "Relative terrain before bridge clearance"
+}

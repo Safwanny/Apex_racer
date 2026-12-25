@@ -1,0 +1,7 @@
+track,teacher,first_issue_m,first_issue_s,start_m,steer_error_deg,pedal_error,steer,pedal,both
+austria,cem11,1294,29.8,1117,1.57,0.148,0,1,1
+bahrain,cem11,2462,64.16,2250,7.714,0.181,0,0,0
+spa,cem11,1089,25.88,779,0.652,0.221,1,1,1
+mexico,cem11,3631,93.28,3492,4.274,0.148,1,1,1
+abudhabi,cem11,4835,111.16,4612,0.462,0.209,0,1,1
+qatar,cem11,1538,38.28,1347,0.356,0.202,0,0,0

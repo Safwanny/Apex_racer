@@ -1,0 +1,43 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 1.6690476662894504,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:52.044922+00:00",
+  "registration": {
+    "geo_id": "ae-2009",
+    "nominal_m": 5281,
+    "centre": "Bacinger",
+    "rotation_rad": 0.0,
+    "widths": "YasMarina.csv",
+    "median_alignment_error_m": 1.628,
+    "max_alignment_error_m": 78.221,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_abu_dhabi_grand_prix_-_event_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_quarantine_zone_and_red_zones.pdf#page=2",
+    "first_bend": "L",
+    "numbered_turns": 16,
+    "estimated_width_fraction": 0.1074,
+    "latitude": 24.469950995276385,
+    "longitude": 54.605317700734304,
+    "length_scale": 1.0046809499233529
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10677/7042.png",
+      "sha256": "8e47729334ffe5e2829f9e3ce9d6cb1b55ae931859e80bf955a802afae2a4e4c"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10676/7042.png",
+      "sha256": "e3bf6314bd1db5ff4bda79afd140e44557fefc8d13503ce6fb092c86c1a7d029"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10677/7043.png",
+      "sha256": "4486eddf43bcd779be7ed281b68793e4fb5a99d74bc31e903adf2db84b7bd36f"
+    }
+  ],
+  "raw_min_m": -6.5475034108699806,
+  "raw_max_m": 4.962209640522971,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": -2.7193083866641032,
+  "range_m": 10.7,
+  "max_abs_grade_pct": 6.187623580719982,
+  "note": "Relative terrain before bridge clearance"
+}

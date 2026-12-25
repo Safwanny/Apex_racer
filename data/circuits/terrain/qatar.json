@@ -1,0 +1,37 @@
+{
+  "range_source": "terrain",
+  "height_scale": 1.0,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:52.123527+00:00",
+  "registration": {
+    "geo_id": "qa-2004",
+    "nominal_m": 5419,
+    "centre": "Bacinger",
+    "rotation_rad": 0.0,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_qatar_grand_prix_-_event_notes_-_circuit_map._pit_lane_drawing_emergency_exits_map_ers_battery_containment_area_red_zones_map.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 16,
+    "widths": "https://www.lcsc.qa/circuit-and-venue-hire",
+    "constant_width_m": 12.0,
+    "latitude": 25.48902932579132,
+    "longitude": 51.449710151384345,
+    "length_scale": 1.0050017022176378
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10533/6991.png",
+      "sha256": "f0a5ca3cec8b2fc07a8e6459ddbf1c87f1da10100fe4b10166381357f8f64a28"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10534/6991.png",
+      "sha256": "c36dafb4e0f662773a7cbd2bd30111bb2a429e91caa379df9e6a3736f50e4d5a"
+    }
+  ],
+  "raw_min_m": 8.105298656353671,
+  "raw_max_m": 19.0,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 9.305149550068336,
+  "range_m": 7.31881579752309,
+  "max_abs_grade_pct": 4.224952974945868,
+  "note": "Relative terrain before bridge clearance"
+}

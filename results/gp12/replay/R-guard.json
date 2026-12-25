@@ -1,0 +1,293 @@
+{
+  "source": "models/gp12/R-guard.json",
+  "model": "f3af9c4f7392422e47d9b7472ea4e8ede530cbb4ede157a669621654c190f24a",
+  "driver": "apex12r",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "R-guard",
+        "track": "monza",
+        "outcome": "lap",
+        "legal_s": 118.92,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.20141,
+        "steer": 2.1042,
+        "reversals": 0.02921,
+        "pedal": 1.3294,
+        "band5": 0.01382,
+        "fast_s": 68.76,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "silverstone": {
+      "lap": {
+        "model": "R-guard",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 134.8,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.17773,
+        "steer": 1.9608,
+        "reversals": 0.0,
+        "pedal": 1.4351,
+        "band5": 0.00341,
+        "fast_s": 59.28,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "R-guard",
+        "track": "hungary",
+        "outcome": "lap",
+        "legal_s": 117.52,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.37301,
+        "steer": 3.7608,
+        "reversals": 0.03234,
+        "pedal": 1.5004,
+        "band5": 0.00476,
+        "fast_s": 31.32,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "R-guard",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 109.6,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.43605,
+        "steer": 5.5844,
+        "reversals": 0.02744,
+        "pedal": 1.32,
+        "band5": 0.00812,
+        "fast_s": 36.8,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "austria": {
+      "lap": {
+        "model": "R-guard",
+        "track": "austria",
+        "outcome": "lap",
+        "legal_s": 97.24,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.20525,
+        "steer": 2.1111,
+        "reversals": 0.0,
+        "pedal": 1.2962,
+        "band5": 0.00283,
+        "fast_s": 48.4,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "bahrain": {
+      "lap": {
+        "model": "R-guard",
+        "track": "bahrain",
+        "outcome": "lap",
+        "legal_s": 128.44,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.24852,
+        "steer": 2.775,
+        "reversals": 0.018,
+        "pedal": 1.3428,
+        "band5": 0.00809,
+        "fast_s": 55.96,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "barcelona": {
+      "lap": {
+        "model": "R-guard",
+        "track": "barcelona",
+        "outcome": "lap",
+        "legal_s": 113.4,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.21119,
+        "steer": 3.4199,
+        "reversals": 0.02458,
+        "pedal": 1.384,
+        "band5": 0.0042,
+        "fast_s": 41.08,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "suzuka": {
+      "lap": {
+        "model": "R-guard",
+        "track": "suzuka",
+        "outcome": "lap",
+        "legal_s": 135.2,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.38314,
+        "steer": 2.5237,
+        "reversals": 0.01715,
+        "pedal": 1.364,
+        "band5": 0.00676,
+        "fast_s": 58.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "spa": {
+      "lap": {
+        "model": "R-guard",
+        "track": "spa",
+        "outcome": "lap",
+        "legal_s": 153.32,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.36392,
+        "steer": 3.8037,
+        "reversals": 0.06457,
+        "pedal": 1.4456,
+        "band5": 0.01242,
+        "fast_s": 77.84,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "mexico": {
+      "lap": {
+        "model": "R-guard",
+        "track": "mexico",
+        "outcome": "lap",
+        "legal_s": 111.72,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.1787,
+        "steer": 1.8769,
+        "reversals": 0.0,
+        "pedal": 1.7087,
+        "band5": 0.00452,
+        "fast_s": 36.88,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "abudhabi": {
+      "lap": {
+        "model": "R-guard",
+        "track": "abudhabi",
+        "outcome": "lap",
+        "legal_s": 124.16,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.35313,
+        "steer": 2.0725,
+        "reversals": 0.0,
+        "pedal": 1.4029,
+        "band5": 0.00561,
+        "fast_s": 50.88,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "qatar": {
+      "lap": {
+        "model": "R-guard",
+        "track": "qatar",
+        "outcome": "lap",
+        "legal_s": 128.56,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.43371,
+        "steer": 2.5314,
+        "reversals": 0.01935,
+        "pedal": 1.4489,
+        "band5": 0.00285,
+        "fast_s": 52.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "austin": {
+      "lap": {
+        "model": "R-guard",
+        "track": "austin",
+        "outcome": "lap",
+        "legal_s": 139.76,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.25692,
+        "steer": 1.8347,
+        "reversals": 0.0,
+        "pedal": 1.4876,
+        "band5": 0.00558,
+        "fast_s": 44.32,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "interlagos": {
+      "lap": {
+        "model": "R-guard",
+        "track": "interlagos",
+        "outcome": "lap",
+        "legal_s": 103.68,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.42259,
+        "steer": 2.6053,
+        "reversals": 0.0,
+        "pedal": 1.2456,
+        "band5": 0.00398,
+        "fast_s": 38.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hockenheim": {
+      "lap": {
+        "model": "R-guard",
+        "track": "hockenheim",
+        "outcome": "lap",
+        "legal_s": 110.32,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.50505,
+        "steer": 1.6796,
+        "reversals": 0.0,
+        "pedal": 1.4265,
+        "band5": 0.00261,
+        "fast_s": 42.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

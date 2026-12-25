@@ -1,0 +1,43 @@
+{
+  "range_source": "terrain",
+  "height_scale": 1.0,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:52.186184+00:00",
+  "registration": {
+    "geo_id": "nl-1948",
+    "nominal_m": 4259,
+    "centre": "Bacinger",
+    "rotation_rad": 0.0,
+    "widths": "Zandvoort.csv",
+    "median_alignment_error_m": 1.173,
+    "max_alignment_error_m": 19.639,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 14,
+    "estimated_width_fraction": 0.0169,
+    "latitude": 52.389875488599266,
+    "longitude": 4.541485644933199,
+    "length_scale": 1.0057958055352747
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8398/5382.png",
+      "sha256": "1b99f5e0c6cffe6a6cc09074cba66a53c07fd8158901045f302027c3d16f26d0"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8398/5383.png",
+      "sha256": "7d87b4709042210302186a684365eccded4d1f0e3946740656bdcfe6704e6158"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8399/5383.png",
+      "sha256": "f9626b585dbed80dc043c8937916cee2ffaa3100cda3eedea5c54c5a03eec327"
+    }
+  ],
+  "raw_min_m": 3.4334823365989697,
+  "raw_max_m": 8.574748615956478,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 3.65277703587424,
+  "range_m": 4.137909109667308,
+  "max_abs_grade_pct": 1.5287425000866135,
+  "note": "Relative terrain before bridge clearance"
+}

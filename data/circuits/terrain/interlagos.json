@@ -1,0 +1,38 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 1.0290843697674474,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.975497+00:00",
+  "registration": {
+    "geo_id": "br-1940",
+    "nominal_m": 4309,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "SaoPaulo.csv",
+    "median_alignment_error_m": 1.846,
+    "max_alignment_error_m": 5.265,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf#page=2",
+    "first_bend": "L",
+    "numbered_turns": 15,
+    "latitude": -23.704185704527546,
+    "longitude": -46.699795518254454,
+    "length_scale": 1.0029558993917527
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/6066/9302.png",
+      "sha256": "ad216732972c5c82b8712e9d2396dd0ee8d01ff4fa103bf4aed95c89c0472432"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/6066/9303.png",
+      "sha256": "8bbedf7c176ba606bc8b6a0c13c7d52ba217f7bfa5f785253e88e30763297c0d"
+    }
+  ],
+  "raw_min_m": 744.1684884617935,
+  "raw_max_m": 788.6581777979862,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 745.4138925558417,
+  "range_m": 43.0,
+  "max_abs_grade_pct": 8.952776975567717,
+  "note": "Relative terrain before bridge clearance"
+}

@@ -1,0 +1,128 @@
+{
+  "source": "models/gp12/LSTM-42.pt",
+  "model": "57ccbe5bec289f2273563973bfcd448079f60e4c76588b05daa017d87d567c89",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "LSTM-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.418,
+        "gap": "",
+        "steer": 0.605,
+        "reversals": 0.0,
+        "pedal": 1.0811,
+        "band5": 0.00028,
+        "fast_s": 8.72,
+        "lock_s": 0.96,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "LSTM-42",
+          "track": "monza",
+          "at_m": 661,
+          "kmh": 115,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 4,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "LSTM-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.881,
+        "gap": "",
+        "steer": 2.5776,
+        "reversals": 0.0,
+        "pedal": 1.1373,
+        "band5": 0.00619,
+        "fast_s": 3.24,
+        "lock_s": 0.0,
+        "spin_s": 1.57
+      },
+      "crossings": [
+        {
+          "driver": "LSTM-42",
+          "track": "silverstone",
+          "at_m": 346,
+          "kmh": -6,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 45,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "LSTM-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 13.905,
+        "gap": "",
+        "steer": 0.7447,
+        "reversals": 0.0,
+        "pedal": 1.154,
+        "band5": 0.00237,
+        "fast_s": 7.72,
+        "lock_s": 0.0,
+        "spin_s": 0.765
+      },
+      "crossings": [
+        {
+          "driver": "LSTM-42",
+          "track": "hungary",
+          "at_m": 609,
+          "kmh": 62,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -4,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "LSTM-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.756,
+        "gap": "",
+        "steer": 4.0393,
+        "reversals": 0.0,
+        "pedal": 1.3741,
+        "band5": 0.01007,
+        "fast_s": 1.8,
+        "lock_s": 0.0,
+        "spin_s": 0.015
+      },
+      "crossings": [
+        {
+          "driver": "LSTM-42",
+          "track": "zandvoort",
+          "at_m": 245,
+          "kmh": 96,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -9,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

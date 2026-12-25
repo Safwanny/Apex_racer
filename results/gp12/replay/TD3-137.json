@@ -1,0 +1,95 @@
+{
+  "source": "models/gp12/TD3-137.pt",
+  "model": "c831cab308ddf069ba0161317bdfd721bbbf337b8b393ceac3291ccbc78de62b",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "TD3-137",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.181,
+        "gap": "",
+        "steer": 1.5288,
+        "reversals": 0.0,
+        "pedal": 1.1404,
+        "band5": 0.00099,
+        "fast_s": 7.88,
+        "lock_s": 0.535,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3-137",
+          "track": "monza",
+          "at_m": 648,
+          "kmh": 73,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -9,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "TD3-137",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 146.6,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 8.56043,
+        "steer": 1.1628,
+        "reversals": 0.0,
+        "pedal": 0.6643,
+        "band5": 0.00079,
+        "fast_s": 56.28,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "TD3-137",
+        "track": "hungary",
+        "outcome": "lap",
+        "legal_s": 126.68,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.39234,
+        "steer": 1.3278,
+        "reversals": 0.0,
+        "pedal": 0.6666,
+        "band5": 0.00048,
+        "fast_s": 26.08,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "TD3-137",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 120.88,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 9.81105,
+        "steer": 1.9217,
+        "reversals": 0.0,
+        "pedal": 0.6512,
+        "band5": 0.00069,
+        "fast_s": 29.92,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

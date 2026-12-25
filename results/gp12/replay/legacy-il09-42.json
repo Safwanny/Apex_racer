@@ -1,0 +1,106 @@
+{
+  "source": "models/gp12/legacy-il09-42.pt",
+  "model": "996d29b2e00b05fbabc86cca5afa9c160cddca3243d29e35404377af1d487424",
+  "driver": "il09",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "legacy-il09-42",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 32.237,
+        "gap": "",
+        "steer": 5.2921,
+        "reversals": 0.50813,
+        "pedal": 1.9186,
+        "band5": 0.0803,
+        "fast_s": 69.16,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "legacy-il09-42",
+          "track": "monza",
+          "at_m": 1867,
+          "kmh": 64,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": 4,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "legacy-il09-42",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 137.24,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.62915,
+        "steer": 6.8434,
+        "reversals": 0.87719,
+        "pedal": 1.7204,
+        "band5": 0.25701,
+        "fast_s": 59.6,
+        "lock_s": 0.0,
+        "spin_s": 0.26
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "legacy-il09-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 54.876,
+        "gap": "",
+        "steer": 8.1637,
+        "reversals": 0.73333,
+        "pedal": 1.3703,
+        "band5": 0.03449,
+        "fast_s": 30.4,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "legacy-il09-42",
+          "track": "hungary",
+          "at_m": 2404,
+          "kmh": 79,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": -15,
+          "side": "inside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "legacy-il09-42",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 111.8,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.5625,
+        "steer": 10.2398,
+        "reversals": 1.07809,
+        "pedal": 1.5257,
+        "band5": 0.05537,
+        "fast_s": 34.64,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

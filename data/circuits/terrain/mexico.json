@@ -1,0 +1,38 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.17976937565187534,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.914925+00:00",
+  "registration": {
+    "geo_id": "mx-1962",
+    "nominal_m": 4304,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "MexicoCity.csv",
+    "median_alignment_error_m": 1.501,
+    "max_alignment_error_m": 5.735,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_mexico_city_grand_prix_-_event_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_quarantine_zone_area.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 17,
+    "latitude": 19.406021733392095,
+    "longitude": -99.09274009493916,
+    "length_scale": 1.0054440952707857
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/3682/7291.png",
+      "sha256": "ff566cf26838578134aecc29065f09517b9cff8c6177c9180e23263656aec180"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/3681/7291.png",
+      "sha256": "6a2e08b68ef4815d5b276b7fb7094ea6e91f4b7eed281baf57e4ad5423dc9f27"
+    }
+  ],
+  "raw_min_m": 2222.4696993245216,
+  "raw_max_m": 2251.4861750549358,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 2227.3634763841733,
+  "range_m": 2.8,
+  "max_abs_grade_pct": 1.3283557117141793,
+  "note": "Relative terrain before bridge clearance"
+}

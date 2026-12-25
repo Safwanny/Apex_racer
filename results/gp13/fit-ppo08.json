@@ -1,0 +1,247 @@
+{
+  "parent": "202d7b57abba841a0e20de3c0afdf2259407824c7ba3694be696bf236bdc9d98",
+  "seed": 137,
+  "examples": 9888,
+  "history": [
+    {
+      "epoch": 1,
+      "rates": [
+        0.0,
+        0.0,
+        4e-05
+      ],
+      "objective": 0.06541563859842356
+    },
+    {
+      "epoch": 2,
+      "rates": [
+        0.0,
+        0.0,
+        4e-05
+      ],
+      "objective": 0.04087622620430579
+    },
+    {
+      "epoch": 3,
+      "rates": [
+        0.0,
+        0.0,
+        4e-05
+      ],
+      "objective": 0.03601011319212543,
+      "validation": {
+        "legal": 4,
+        "loss": 130.18762871403914,
+        "mean_s": 119.93,
+        "failures": {}
+      }
+    },
+    {
+      "epoch": 4,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.03250944966444306
+    },
+    {
+      "epoch": 5,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.029444139981250547
+    },
+    {
+      "epoch": 6,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.02777237298636182,
+      "validation": {
+        "legal": 4,
+        "loss": 130.25211966281225,
+        "mean_s": 119.89,
+        "failures": {}
+      }
+    },
+    {
+      "epoch": 7,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.026783909708936623
+    },
+    {
+      "epoch": 8,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.026180964554012014
+    },
+    {
+      "epoch": 9,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.02568039545204647,
+      "validation": {
+        "legal": 4,
+        "loss": 129.93967368321466,
+        "mean_s": 119.96,
+        "failures": {}
+      }
+    },
+    {
+      "epoch": 10,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.025286496842949136
+    },
+    {
+      "epoch": 11,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.024961627374816095
+    },
+    {
+      "epoch": 12,
+      "rates": [
+        9e-06,
+        1.8e-05,
+        3e-05
+      ],
+      "objective": 0.024716420376426195,
+      "validation": {
+        "legal": 4,
+        "loss": 130.08277459107936,
+        "mean_s": 119.93,
+        "failures": {}
+      }
+    },
+    {
+      "epoch": 13,
+      "rates": [
+        2e-06,
+        4e-06,
+        8e-06
+      ],
+      "objective": 0.024504190039576837
+    },
+    {
+      "epoch": 14,
+      "rates": [
+        2e-06,
+        4e-06,
+        8e-06
+      ],
+      "objective": 0.024425999149921256
+    },
+    {
+      "epoch": 15,
+      "rates": [
+        2e-06,
+        4e-06,
+        8e-06
+      ],
+      "objective": 0.024379259994114874,
+      "validation": {
+        "legal": 4,
+        "loss": 130.0938659279762,
+        "mean_s": 119.92,
+        "failures": {}
+      }
+    },
+    {
+      "epoch": 16,
+      "rates": [
+        2e-06,
+        4e-06,
+        8e-06
+      ],
+      "objective": 0.02433078797552192
+    },
+    {
+      "epoch": 17,
+      "rates": [
+        2e-06,
+        4e-06,
+        8e-06
+      ],
+      "objective": 0.024289100578591277
+    },
+    {
+      "epoch": 18,
+      "rates": [
+        2e-06,
+        4e-06,
+        8e-06
+      ],
+      "objective": 0.024241445097819114,
+      "validation": {
+        "legal": 4,
+        "loss": 130.08034522776282,
+        "mean_s": 119.93,
+        "failures": {}
+      }
+    }
+  ],
+  "tracks": [
+    "austria",
+    "bahrain",
+    "barcelona",
+    "suzuka",
+    "spa",
+    "mexico",
+    "abudhabi",
+    "qatar"
+  ],
+  "before": {
+    "legal": 4,
+    "loss": 130.24752785514858,
+    "mean_s": 119.73,
+    "failures": {}
+  },
+  "best": [
+    4,
+    -129.93967368321466
+  ],
+  "selected": 9,
+  "changed_tensors": [
+    "road.0.weight",
+    "road.0.bias",
+    "road.2.weight",
+    "road.2.bias",
+    "road.4.weight",
+    "road.4.bias",
+    "road.7.weight",
+    "road.7.bias",
+    "road.8.weight",
+    "road.8.bias",
+    "memory.weight_ih_l0",
+    "memory.weight_hh_l0",
+    "memory.bias_ih_l0",
+    "memory.bias_hh_l0",
+    "actor.0.weight",
+    "actor.0.bias",
+    "actor.2.weight",
+    "actor.2.bias"
+  ],
+  "model": "056548a5eeec61fc2ed245bfd068435dee73f09fda4ef618f7c3ede99940590c"
+}

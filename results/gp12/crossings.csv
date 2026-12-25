@@ -1,0 +1,376 @@
+driver,track,at_m,kmh,turn,type,from_marker_m,side
+B-137,monza,648,84,1,opposing,-9,inside
+B-137,monza,674,93,1,opposing,17,outside
+B-137,monza,718,87,2,opposing,22,outside
+B-137,silverstone,3650,126,11,opposing,26,outside
+B-137,silverstone,5718,137,18,other bend,57,outside
+B-137,hungary,1368,140,3,other bend,44,outside
+B-137,hungary,1784,128,4,other bend,-11,inside
+B-137,hungary,2362,90,6,opposing,-9,inside
+B-137,hungary,2399,99,7,opposing,-20,inside
+B-137,hungary,2437,106,7,opposing,18,outside
+B-137,hungary,2734,89,9,opposing,-9,outside
+B-137,hungary,3134,124,11,other bend,13,outside
+B-137,hungary,3785,82,13,other bend,-5,outside
+B-137,zandvoort,573,86,2,opposing,-8,inside
+B-137,zandvoort,1389,203,6,opposing,70,outside
+B-137,zandvoort,3475,123,13,other bend,78,outside
+B-271,monza,648,85,1,opposing,-9,inside
+B-271,monza,673,93,1,opposing,16,outside
+B-271,monza,719,88,2,opposing,23,outside
+B-271,silverstone,3657,132,11,opposing,33,outside
+B-271,silverstone,5716,138,18,other bend,55,outside
+B-271,hungary,1369,142,3,other bend,45,outside
+B-271,hungary,1783,129,4,other bend,-12,inside
+B-271,hungary,2361,91,6,opposing,-10,inside
+B-271,hungary,2398,99,7,opposing,-21,inside
+B-271,hungary,2437,107,7,opposing,18,outside
+B-271,hungary,2731,89,9,opposing,-12,outside
+B-271,hungary,3136,126,11,other bend,15,outside
+B-271,hungary,3787,81,13,other bend,-3,outside
+B-271,zandvoort,574,84,2,opposing,-7,inside
+B-271,zandvoort,1394,205,6,opposing,75,outside
+B-271,zandvoort,3476,123,13,other bend,79,outside
+B-42,monza,647,85,1,opposing,-10,inside
+B-42,monza,674,92,1,opposing,17,outside
+B-42,monza,719,87,2,opposing,23,outside
+B-42,silverstone,3644,124,11,opposing,20,outside
+B-42,hungary,1782,130,4,other bend,-13,inside
+B-42,hungary,2360,90,6,opposing,-11,inside
+B-42,hungary,2399,99,7,opposing,-20,inside
+B-42,hungary,2437,106,7,opposing,18,outside
+B-42,hungary,2725,92,9,opposing,-18,outside
+B-42,hungary,3131,125,11,other bend,10,outside
+B-42,hungary,3779,89,13,other bend,-11,outside
+B-42,zandvoort,573,88,2,opposing,-8,inside
+B-42,zandvoort,1391,203,6,opposing,72,outside
+B-42,zandvoort,2429,79,10,other bend,0,outside
+B-42,zandvoort,3475,123,13,other bend,78,outside
+CNN-42,monza,617,236,1,opposing,-40,inside
+CNN-42,monza,665,214,1,opposing,8,outside
+CNN-42,silverstone,322,164,1,other bend,21,outside
+CNN-42,hungary,611,201,1,other bend,-2,outside
+CNN-42,zandvoort,244,166,1,other bend,-10,outside
+Dagger-42,monza,647,77,1,opposing,-10,inside
+Dagger-42,monza,677,89,2,opposing,-19,inside
+Dagger-42,monza,717,70,2,opposing,21,outside
+Dagger-42,monza,1856,100,4,opposing,-7,inside
+Dagger-42,monza,2257,111,6,other bend,-17,inside
+Dagger-42,monza,2347,122,6,other bend,73,outside
+Dagger-42,monza,2665,130,7,other bend,58,outside
+Dagger-42,monza,3855,136,10,opposing,-12,inside
+Dagger-42,monza,3917,135,10,opposing,50,outside
+Dagger-42,silverstone,946,55,4,opposing,15,outside
+Dagger-42,hungary,1087,96,2,other bend,-18,inside
+Dagger-42,hungary,1785,114,4,other bend,-10,inside
+Dagger-42,hungary,2360,85,6,opposing,-11,inside
+Dagger-42,hungary,2403,92,7,opposing,-16,inside
+Dagger-42,hungary,2436,98,7,opposing,17,outside
+Dagger-42,zandvoort,3474,119,13,other bend,77,outside
+Deep-42,monza,658,134,1,opposing,1,outside
+Deep-42,silverstone,313,71,1,other bend,12,outside
+Deep-42,hungary,599,140,1,other bend,-14,outside
+Deep-42,zandvoort,234,114,1,other bend,-20,outside
+E-137,monza,647,77,1,opposing,-10,inside
+E-137,monza,677,29,2,opposing,-19,inside
+E-137,hungary,1791,83,4,other bend,-4,inside
+E-137,hungary,2404,90,7,opposing,-15,inside
+E-137,hungary,2435,91,7,opposing,16,outside
+E-271,monza,648,73,1,opposing,-9,inside
+E-271,monza,678,87,2,opposing,-18,inside
+E-271,monza,722,64,2,opposing,26,outside
+E-271,monza,1858,93,4,opposing,-5,inside
+E-271,hungary,1782,110,4,other bend,-13,inside
+E-271,hungary,2405,94,7,opposing,-14,inside
+E-271,hungary,2435,95,7,opposing,16,outside
+E-42,monza,648,75,1,opposing,-9,inside
+E-42,monza,678,15,2,opposing,-18,inside
+E-42,hungary,2439,87,7,opposing,20,outside
+F-42,monza,647,79,1,opposing,-10,inside
+F-42,monza,676,92,1,opposing,19,outside
+F-42,monza,717,80,2,opposing,21,outside
+F-42,monza,774,94,2,opposing,78,inside
+F-42,silverstone,944,58,4,opposing,13,outside
+F-42,silverstone,1188,140,5,other bend,41,outside
+F-42,silverstone,4980,116,15,other bend,33,outside
+F-42,hungary,1788,140,4,other bend,-7,inside
+F-42,hungary,1841,136,4,other bend,46,outside
+F-42,hungary,2394,98,6,opposing,23,outside
+F-42,hungary,2436,114,7,opposing,17,outside
+F-42,hungary,2734,91,9,opposing,-9,outside
+F-42,hungary,3772,97,13,other bend,-18,outside
+F-42,zandvoort,572,87,2,opposing,-9,inside
+F-42,zandvoort,1393,205,6,opposing,74,outside
+FT-42,monza,648,79,1,opposing,-9,inside
+FT-42,monza,676,91,1,opposing,19,outside
+FT-42,monza,717,81,2,opposing,21,outside
+FT-42,monza,768,84,2,opposing,72,inside
+FT-42,silverstone,945,61,4,opposing,14,outside
+FT-42,silverstone,1190,140,5,other bend,43,outside
+FT-42,silverstone,4994,106,15,other bend,47,outside
+FT-42,silverstone,5710,127,18,other bend,49,outside
+FT-42,hungary,1789,135,4,other bend,-6,inside
+FT-42,hungary,1844,135,4,other bend,49,outside
+FT-42,hungary,2395,99,7,opposing,-24,inside
+FT-42,hungary,2436,113,7,opposing,17,outside
+FT-42,hungary,2743,93,9,opposing,0,outside
+FT-42,hungary,3774,95,13,other bend,-16,outside
+FT-42,zandvoort,574,86,2,opposing,-7,inside
+FT-42,zandvoort,1395,206,6,opposing,76,outside
+Fixed-42,monza,647,78,1,opposing,-10,inside
+Fixed-42,monza,676,88,1,opposing,19,outside
+Fixed-42,monza,718,70,2,opposing,22,outside
+Fixed-42,monza,1859,102,4,opposing,-4,inside
+Fixed-42,monza,1909,56,5,opposing,-5,inside
+Fixed-42,monza,2352,128,6,other bend,78,outside
+Fixed-42,monza,2657,128,7,other bend,50,outside
+Fixed-42,monza,3850,144,10,opposing,-17,inside
+Fixed-42,monza,3910,131,10,opposing,43,outside
+Fixed-42,silverstone,3645,133,11,opposing,21,outside
+Fixed-42,silverstone,5714,134,18,other bend,53,outside
+Fixed-42,hungary,1784,131,4,other bend,-11,inside
+Fixed-42,hungary,2361,87,6,opposing,-10,inside
+Fixed-42,hungary,2401,90,7,opposing,-18,inside
+Fixed-42,hungary,2435,97,7,opposing,16,outside
+Fixed-42,hungary,2749,98,9,opposing,6,outside
+Fixed-42,hungary,3144,127,11,other bend,23,outside
+Fixed-42,hungary,3785,82,13,other bend,-5,outside
+Fixed-42,zandvoort,573,87,2,opposing,-8,inside
+Fixed-42,zandvoort,1393,205,6,opposing,74,outside
+Fixed-42,zandvoort,3476,123,13,other bend,79,outside
+GRU-42,monza,657,141,1,opposing,0,outside
+GRU-42,silverstone,320,135,1,other bend,19,outside
+GRU-42,hungary,544,223,1,other bend,-69,outside
+GRU-42,zandvoort,231,140,1,other bend,-23,outside
+LSTM-42,monza,661,115,1,opposing,4,outside
+LSTM-42,silverstone,346,-6,1,other bend,45,outside
+LSTM-42,hungary,609,62,1,other bend,-4,outside
+LSTM-42,zandvoort,245,96,1,other bend,-9,outside
+M-42,monza,648,80,1,opposing,-9,inside
+M-42,monza,676,92,1,opposing,19,outside
+M-42,monza,717,80,2,opposing,21,outside
+M-42,monza,773,91,2,opposing,77,inside
+M-42,silverstone,945,77,4,opposing,14,outside
+M-42,silverstone,989,72,4,opposing,58,inside
+M-42,hungary,1790,135,4,other bend,-5,inside
+M-42,hungary,1842,134,4,other bend,47,outside
+M-42,hungary,2395,99,6,opposing,24,outside
+M-42,hungary,2437,113,7,opposing,18,outside
+M-42,hungary,3773,96,13,other bend,-17,outside
+M-42,zandvoort,572,88,2,opposing,-9,inside
+M-42,zandvoort,1394,206,6,opposing,75,outside
+MLP-42,monza,660,147,1,opposing,3,outside
+MLP-42,silverstone,315,168,1,other bend,14,outside
+MLP-42,hungary,595,173,1,other bend,-18,outside
+MLP-42,zandvoort,233,166,1,other bend,-21,outside
+P-137,monza,650,82,1,opposing,-7,inside
+P-137,monza,673,93,1,opposing,16,outside
+P-137,monza,719,91,2,opposing,23,outside
+P-137,silverstone,944,48,4,opposing,13,outside
+P-137,silverstone,3653,136,11,opposing,29,outside
+P-137,silverstone,5709,130,18,other bend,48,outside
+P-137,hungary,1786,139,4,other bend,-9,inside
+P-137,hungary,1844,135,4,other bend,49,outside
+P-137,hungary,2395,98,7,opposing,-24,inside
+P-137,hungary,2437,111,7,opposing,18,outside
+P-137,hungary,2738,95,9,opposing,-5,outside
+P-137,hungary,3149,128,11,other bend,28,outside
+P-137,hungary,3773,93,13,other bend,-17,outside
+P-137,zandvoort,1394,206,6,opposing,75,outside
+P-137,zandvoort,3469,120,13,other bend,72,outside
+P-271,monza,647,79,1,opposing,-10,inside
+P-271,monza,677,91,2,opposing,-19,inside
+P-271,monza,718,75,2,opposing,22,outside
+P-271,monza,1859,102,4,opposing,-4,inside
+P-271,monza,1907,56,5,opposing,-7,inside
+P-271,monza,1953,100,5,opposing,39,outside
+P-271,monza,2351,128,6,other bend,77,outside
+P-271,monza,2655,128,7,other bend,48,outside
+P-271,monza,2993,231,,unmatched,,
+P-271,monza,3851,149,10,opposing,-16,inside
+P-271,monza,3907,135,10,opposing,40,outside
+P-271,silverstone,948,57,4,opposing,17,outside
+P-271,silverstone,3656,133,11,opposing,32,outside
+P-271,silverstone,5712,133,18,other bend,51,outside
+P-271,hungary,1784,130,4,other bend,-11,inside
+P-271,hungary,2363,91,6,opposing,-8,inside
+P-271,hungary,2397,98,7,opposing,-22,inside
+P-271,hungary,2437,109,7,opposing,18,outside
+P-271,hungary,2732,91,9,opposing,-11,outside
+P-271,hungary,3138,127,11,other bend,17,outside
+P-271,hungary,3777,94,13,other bend,-13,outside
+P-271,zandvoort,1395,207,6,opposing,76,outside
+P-271,zandvoort,2431,80,10,other bend,2,outside
+P-271,zandvoort,3468,120,13,other bend,71,outside
+P-42,monza,647,82,1,opposing,-10,inside
+P-42,monza,675,91,1,opposing,18,outside
+P-42,monza,717,81,2,opposing,21,outside
+P-42,monza,767,78,2,opposing,71,inside
+P-42,silverstone,4985,115,15,other bend,38,outside
+P-42,silverstone,5706,129,18,other bend,45,outside
+P-42,hungary,1372,145,3,other bend,48,outside
+P-42,hungary,1786,138,4,other bend,-9,inside
+P-42,hungary,1847,137,4,other bend,52,outside
+P-42,hungary,2394,95,6,opposing,23,outside
+P-42,hungary,2436,110,7,opposing,17,outside
+P-42,hungary,2748,98,9,opposing,5,outside
+P-42,hungary,3151,130,11,other bend,30,outside
+P-42,hungary,3776,87,13,other bend,-14,outside
+P-42,zandvoort,1397,208,6,opposing,78,outside
+P-42,zandvoort,3465,117,13,other bend,68,outside
+PPO-137,monza,647,77,1,opposing,-10,inside
+PPO-137,monza,678,14,2,opposing,-18,inside
+PPO-137,hungary,2440,87,7,opposing,21,outside
+PPO-271,monza,647,75,1,opposing,-10,inside
+PPO-271,monza,679,9,2,opposing,-17,inside
+PPO-271,monza,1857,95,4,opposing,-6,inside
+PPO-271,hungary,2441,88,7,opposing,22,outside
+PPO-42,monza,647,76,1,opposing,-10,inside
+PPO-42,monza,678,13,2,opposing,-18,inside
+PPO-42,hungary,2439,88,7,opposing,20,outside
+PrivPPO-137,monza,647,77,1,opposing,-10,inside
+PrivPPO-137,monza,678,14,2,opposing,-18,inside
+PrivPPO-137,hungary,2440,87,7,opposing,21,outside
+PrivPPO-271,monza,647,74,1,opposing,-10,inside
+PrivPPO-271,monza,679,13,2,opposing,-17,inside
+PrivPPO-271,monza,1857,96,4,opposing,-6,inside
+PrivPPO-271,hungary,2441,88,7,opposing,22,outside
+PrivPPO-42,monza,647,76,1,opposing,-10,inside
+PrivPPO-42,monza,678,14,2,opposing,-18,inside
+PrivPPO-42,hungary,2439,88,7,opposing,20,outside
+Rate0.1-42,monza,648,79,1,opposing,-9,inside
+Rate0.1-42,monza,675,90,1,opposing,18,outside
+Rate0.1-42,monza,718,77,2,opposing,22,outside
+Rate0.1-42,monza,1858,102,4,opposing,-5,inside
+Rate0.1-42,monza,1908,56,5,opposing,-6,inside
+Rate0.1-42,monza,2352,128,6,other bend,78,outside
+Rate0.1-42,monza,2655,128,7,other bend,48,outside
+Rate0.1-42,monza,3852,145,10,opposing,-15,inside
+Rate0.1-42,monza,3910,133,10,opposing,43,outside
+Rate0.1-42,silverstone,3655,133,11,opposing,31,outside
+Rate0.1-42,silverstone,5711,135,18,other bend,50,outside
+Rate0.1-42,hungary,1368,142,3,other bend,44,outside
+Rate0.1-42,hungary,1782,127,4,other bend,-13,inside
+Rate0.1-42,hungary,2361,92,6,opposing,-10,inside
+Rate0.1-42,hungary,2397,97,7,opposing,-22,inside
+Rate0.1-42,hungary,2437,107,7,opposing,18,outside
+Rate0.1-42,hungary,2733,90,9,opposing,-10,outside
+Rate0.1-42,hungary,3139,126,11,other bend,18,outside
+Rate0.1-42,hungary,3782,86,13,other bend,-8,outside
+Rate0.1-42,zandvoort,575,84,2,opposing,-6,inside
+Rate0.1-42,zandvoort,1397,207,6,opposing,78,outside
+Rate0.1-42,zandvoort,3473,122,13,other bend,76,outside
+SAC-137,monza,647,75,1,opposing,-10,inside
+SAC-137,monza,679,7,2,opposing,-17,inside
+SAC-271,monza,647,76,1,opposing,-10,inside
+SAC-271,monza,678,0,2,opposing,-18,inside
+SAC-271,hungary,2440,87,7,opposing,21,outside
+SAC-42,monza,648,75,1,opposing,-9,inside
+SAC-42,hungary,2439,86,7,opposing,20,outside
+Smooth-42,monza,648,79,1,opposing,-9,inside
+Smooth-42,monza,676,91,1,opposing,19,outside
+Smooth-42,monza,717,81,2,opposing,21,outside
+Smooth-42,monza,768,84,2,opposing,72,inside
+Smooth-42,silverstone,945,61,4,opposing,14,outside
+Smooth-42,silverstone,1190,140,5,other bend,43,outside
+Smooth-42,silverstone,4994,106,15,other bend,47,outside
+Smooth-42,silverstone,5710,127,18,other bend,49,outside
+Smooth-42,hungary,1789,135,4,other bend,-6,inside
+Smooth-42,hungary,1844,135,4,other bend,49,outside
+Smooth-42,hungary,2395,99,7,opposing,-24,inside
+Smooth-42,hungary,2436,113,7,opposing,17,outside
+Smooth-42,hungary,2743,93,9,opposing,0,outside
+Smooth-42,hungary,3774,95,13,other bend,-16,outside
+Smooth-42,zandvoort,574,86,2,opposing,-7,inside
+Smooth-42,zandvoort,1395,206,6,opposing,76,outside
+T-42,monza,647,82,1,opposing,-10,inside
+T-42,monza,675,92,1,opposing,18,outside
+T-42,monza,717,81,2,opposing,21,outside
+T-42,monza,765,64,2,opposing,69,inside
+T-42,silverstone,946,58,4,opposing,15,outside
+T-42,silverstone,5000,107,15,other bend,53,outside
+T-42,silverstone,5709,126,18,other bend,48,outside
+T-42,hungary,1790,139,4,other bend,-5,inside
+T-42,hungary,1840,135,4,other bend,45,outside
+T-42,hungary,2392,96,6,opposing,21,outside
+T-42,hungary,2435,113,7,opposing,16,outside
+T-42,zandvoort,1394,206,6,opposing,75,outside
+T-42,zandvoort,3470,119,13,other bend,73,outside
+TD3-137,monza,648,73,1,opposing,-9,inside
+TD3-271,monza,648,76,1,opposing,-9,inside
+TD3-271,monza,677,13,2,opposing,-19,inside
+TD3-271,hungary,2441,87,7,opposing,22,outside
+TD3-42,monza,647,75,1,opposing,-10,inside
+TD3-42,monza,679,3,2,opposing,-17,inside
+TD3-42,hungary,2440,87,7,opposing,21,outside
+TD3BC-137,monza,646,82,1,opposing,-11,inside
+TD3BC-137,monza,675,35,1,opposing,18,outside
+TD3BC-137,silverstone,835,66,3,opposing,48,inside
+TD3BC-137,hungary,2437,91,7,opposing,18,outside
+TD3BC-271,monza,644,71,1,opposing,-13,inside
+TD3BC-271,monza,1857,80,4,opposing,-6,inside
+TD3BC-271,monza,3007,206,,unmatched,,
+TD3BC-271,monza,3679,75,8,opposing,7,inside
+TD3BC-271,silverstone,790,33,3,opposing,3,inside
+TD3BC-271,silverstone,5412,34,16,opposing,0,inside
+TD3BC-271,hungary,1929,146,,unmatched,,
+TD3BC-271,hungary,2262,160,,unmatched,,
+TD3BC-271,hungary,2364,58,6,opposing,-7,inside
+TD3BC-271,hungary,2439,86,7,opposing,20,outside
+TD3BC-271,zandvoort,2990,11,11,opposing,-14,inside
+TD3BC-271,zandvoort,3275,164,,unmatched,,
+TD3BC-42,monza,670,63,1,opposing,13,outside
+TD3BC-42,monza,1855,138,4,opposing,-8,inside
+TD3BC-42,monza,1892,101,5,opposing,-22,inside
+TD3BC-42,monza,1934,84,5,opposing,20,outside
+TD3BC-42,monza,2319,125,6,other bend,45,outside
+TD3BC-42,monza,2637,124,7,other bend,30,outside
+TD3BC-42,monza,3716,127,8,opposing,44,outside
+TD3BC-42,monza,3848,148,10,opposing,-19,inside
+TD3BC-42,monza,3896,134,10,opposing,29,outside
+TD3BC-42,silverstone,804,90,3,opposing,17,outside
+TD3BC-42,hungary,625,77,1,other bend,12,outside
+TD3BC-42,hungary,1132,105,2,other bend,27,outside
+TD3BC-42,hungary,1204,62,,unmatched,,
+TD3BC-42,zandvoort,271,75,1,other bend,17,outside
+TD3BC-42,zandvoort,747,76,3,opposing,28,outside
+TD3BC-42,zandvoort,1226,204,5,opposing,81,outside
+TD3BC-42,zandvoort,1359,195,6,opposing,40,outside
+TD3BC-42,zandvoort,1577,166,7,other bend,-18,outside
+Wide-42,monza,656,164,1,opposing,-1,outside
+Wide-42,silverstone,333,142,1,other bend,32,outside
+Wide-42,hungary,591,172,1,other bend,-22,outside
+Wide-42,zandvoort,231,147,1,other bend,-23,outside
+X-137,monza,651,73,1,opposing,-6,inside
+X-137,monza,678,15,2,opposing,-18,inside
+X-137,monza,1860,93,4,opposing,-3,inside
+X-137,hungary,2442,92,7,opposing,23,outside
+X-137,hungary,2481,121,7,opposing,62,outside
+X-271,monza,649,74,1,opposing,-8,inside
+X-271,monza,678,17,2,opposing,-18,inside
+X-271,monza,1858,94,4,opposing,-5,inside
+X-271,hungary,2441,90,7,opposing,22,outside
+X-271,hungary,2494,128,8,opposing,-75,outside
+X-42,monza,649,73,1,opposing,-8,inside
+X-42,monza,679,3,2,opposing,-17,inside
+X-42,hungary,2441,88,7,opposing,22,outside
+base-il09,hungary,2405,76,7,opposing,-14,inside
+base-ppo08,monza,682,60,2,opposing,-14,inside
+base-ppo08,monza,1898,84,5,opposing,-16,inside
+base-ppo08,monza,3723,118,8,opposing,51,outside
+base-ppo09,monza,687,67,2,opposing,-9,inside
+base-ppo09,monza,1867,75,4,opposing,4,inside
+base-ppo09,monza,2636,105,7,other bend,29,outside
+base-ppo09,hungary,2403,87,7,opposing,-16,inside
+base-ppo09,hungary,3550,87,12,other bend,24,outside
+legacy-il09-42,monza,1867,64,4,opposing,4,inside
+legacy-il09-42,hungary,2404,79,7,opposing,-15,inside
+legacy-ppo08-42,monza,685,60,2,opposing,-11,inside
+legacy-ppo08-42,monza,1894,83,5,opposing,-20,inside
+legacy-ppo08-42,monza,1945,91,5,opposing,31,outside
+legacy-ppo08-42,monza,3675,99,8,opposing,3,inside
+legacy-ppo09-42,monza,687,68,2,opposing,-9,inside
+legacy-ppo09-42,monza,2637,105,7,other bend,30,outside
+legacy-ppo09-42,hungary,2404,84,7,opposing,-15,inside
+legacy-ppo09-42,hungary,3549,85,12,other bend,23,outside
+legacy-ppo09-42,zandvoort,1273,208,6,opposing,-46,inside

@@ -1,0 +1,128 @@
+{
+  "source": "models/gp12/GRU-42.pt",
+  "model": "fcd10ddc0d540c9df6945679daacfd77025d62e706ecbe0ab67e26f68c7df095",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "GRU-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.349,
+        "gap": "",
+        "steer": 1.5302,
+        "reversals": 0.0,
+        "pedal": 0.6086,
+        "band5": 0.00136,
+        "fast_s": 8.92,
+        "lock_s": 0.455,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "GRU-42",
+          "track": "monza",
+          "at_m": 657,
+          "kmh": 141,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 0,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "GRU-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.438,
+        "gap": "",
+        "steer": 2.0266,
+        "reversals": 0.0,
+        "pedal": 0.649,
+        "band5": 0.00038,
+        "fast_s": 3.28,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "GRU-42",
+          "track": "silverstone",
+          "at_m": 320,
+          "kmh": 135,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 19,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "GRU-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 12.413,
+        "gap": "",
+        "steer": 0.9047,
+        "reversals": 0.0,
+        "pedal": 0.5563,
+        "band5": 0.00072,
+        "fast_s": 7.8,
+        "lock_s": 1.355,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "GRU-42",
+          "track": "hungary",
+          "at_m": 544,
+          "kmh": 223,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -69,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "GRU-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.427,
+        "gap": "",
+        "steer": 1.9699,
+        "reversals": 0.0,
+        "pedal": 0.7283,
+        "band5": 0.00019,
+        "fast_s": 1.88,
+        "lock_s": 1.08,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "GRU-42",
+          "track": "zandvoort",
+          "at_m": 231,
+          "kmh": 140,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -23,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

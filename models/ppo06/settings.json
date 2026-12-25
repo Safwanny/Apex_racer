@@ -1,0 +1,24 @@
+{
+  "out": ".runtime\\direct3",
+  "driver": "ppo",
+  "steps": 2097152,
+  "explore": 128,
+  "seed": 42,
+  "threads": 3,
+  "envs": 16,
+  "init": null,
+  "training": [
+    "austria",
+    "bahrain",
+    "barcelona",
+    "qatar",
+    "silverstone"
+  ],
+  "validation": [
+    "monza"
+  ],
+  "horizon": 1024,
+  "gamma": 0.998,
+  "gae": 0.99,
+  "chunk": 64
+}

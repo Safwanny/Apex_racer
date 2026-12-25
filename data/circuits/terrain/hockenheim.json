@@ -1,0 +1,38 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.2556986283212088,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:52.105482+00:00",
+  "registration": {
+    "geo_id": "de-1932",
+    "nominal_m": 4574,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Hockenheim.csv",
+    "median_alignment_error_m": 1.092,
+    "max_alignment_error_m": 4.648,
+    "start_reference": "https://www.fia.com/sites/default/files/doc_1_-_2019_german_grand_prix_-_circuit_map.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 17,
+    "latitude": 49.32794390697937,
+    "longitude": 8.56571842211002,
+    "length_scale": 1.0031309696890454
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8581/5603.png",
+      "sha256": "3dcf6e8901bc5551392d1371ba6ff0aea3c3eda0246553caee046cfcd404c79a"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8582/5603.png",
+      "sha256": "f1a74ceb4b1beb8565aea1bf3a68920bfe12d62eb229ae705767e06bd6045c39"
+    }
+  ],
+  "raw_min_m": 100.13236827346114,
+  "raw_max_m": 118.8266383628615,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 101.32301336454003,
+  "range_m": 4.3,
+  "max_abs_grade_pct": 0.9525323646609731,
+  "note": "Relative terrain before bridge clearance"
+}

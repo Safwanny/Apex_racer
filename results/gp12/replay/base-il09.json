@@ -1,0 +1,95 @@
+{
+  "source": "runs/20261217-185616-590331-il09/policy.pt",
+  "model": "49b53c07e20913f02354ecfbcd975b9abbb9fa63eab2a7ab71eae1ddf984993f",
+  "driver": "il09",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "base-il09",
+        "track": "monza",
+        "outcome": "lap",
+        "legal_s": 123.4,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 3.55824,
+        "steer": 5.3355,
+        "reversals": 0.62792,
+        "pedal": 1.9257,
+        "band5": 0.08568,
+        "fast_s": 68.76,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "silverstone": {
+      "lap": {
+        "model": "base-il09",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 138.84,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 2.81398,
+        "steer": 6.6738,
+        "reversals": 0.95702,
+        "pedal": 1.69,
+        "band5": 0.2787,
+        "fast_s": 59.92,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "base-il09",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 54.895,
+        "gap": "",
+        "steer": 7.4283,
+        "reversals": 0.55249,
+        "pedal": 1.4,
+        "band5": 0.04608,
+        "fast_s": 29.36,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "base-il09",
+          "track": "hungary",
+          "at_m": 2405,
+          "kmh": 76,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": -14,
+          "side": "inside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "base-il09",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 113.84,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 3.4157,
+        "steer": 9.3302,
+        "reversals": 0.92814,
+        "pedal": 1.5203,
+        "band5": 0.05876,
+        "fast_s": 33.72,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

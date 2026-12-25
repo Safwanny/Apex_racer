@@ -1,0 +1,113 @@
+{
+  "algorithm": "sac11",
+  "seed": 137,
+  "il": "2159c21ab3332da8617198502895cac2e2d1a3097b7d8ef7c4831a04b21e5756",
+  "history": [
+    {
+      "ticks": 25600,
+      "elapsed": 6.34077974500542,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 15.280000000000001,
+          "fraction": 0.11184
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 36.0,
+          "fraction": 0.31111
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 38.92,
+          "fraction": 0.32727
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 84.96000000000001,
+          "fraction": 0.61928
+        }
+      }
+    },
+    {
+      "ticks": 51200,
+      "elapsed": 12.033975523001573,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 15.16,
+          "fraction": 0.11179
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 35.68,
+          "fraction": 0.3096
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 38.28,
+          "fraction": 0.32551
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 73.72,
+          "fraction": 0.52175
+        }
+      }
+    },
+    {
+      "ticks": 76800,
+      "elapsed": 18.23698445300397,
+      "validation": {
+        "monza": {
+          "legal": false,
+          "seconds": 15.120000000000001,
+          "fraction": 0.11188
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 16.32,
+          "fraction": 0.14489
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 20.52,
+          "fraction": 0.13767
+        },
+        "zandvoort": {
+          "legal": false,
+          "seconds": 37.92,
+          "fraction": 0.32303
+        }
+      }
+    },
+    {
+      "ticks": 102400,
+      "elapsed": 23.683897697999782,
+      "validation": {
+        "zandvoort": {
+          "legal": false,
+          "seconds": 9.6,
+          "fraction": 0.06473
+        },
+        "monza": {
+          "legal": false,
+          "seconds": 15.16,
+          "fraction": 0.11229
+        },
+        "hungary": {
+          "legal": false,
+          "seconds": 15.92,
+          "fraction": 0.14389
+        },
+        "silverstone": {
+          "legal": false,
+          "seconds": 20.080000000000002,
+          "fraction": 0.13704
+        }
+      }
+    }
+  ],
+  "finished": true,
+  "selected": 25600
+}

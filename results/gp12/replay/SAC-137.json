@@ -1,0 +1,105 @@
+{
+  "source": "models/gp12/SAC-137.pt",
+  "model": "e0b270c10e9d5630a519f38baa7f18f53a35d3c8e77e32ece6c880fc2db8d064",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "SAC-137",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.17,
+        "gap": "",
+        "steer": 1.5605,
+        "reversals": 0.0,
+        "pedal": 1.1688,
+        "band5": 0.00036,
+        "fast_s": 7.88,
+        "lock_s": 0.615,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "SAC-137",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 75,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "SAC-137",
+          "track": "monza",
+          "at_m": 679,
+          "kmh": 7,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -17,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "SAC-137",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 147.88,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 9.50829,
+        "steer": 1.1215,
+        "reversals": 0.0,
+        "pedal": 0.6574,
+        "band5": 0.00052,
+        "fast_s": 55.4,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "SAC-137",
+        "track": "hungary",
+        "outcome": "lap",
+        "legal_s": 127.52,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 8.10444,
+        "steer": 1.3027,
+        "reversals": 0.0,
+        "pedal": 0.6609,
+        "band5": 0.00079,
+        "fast_s": 25.72,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "SAC-137",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 121.96,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 10.79215,
+        "steer": 1.8634,
+        "reversals": 0.0,
+        "pedal": 0.6468,
+        "band5": 0.00066,
+        "fast_s": 29.56,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

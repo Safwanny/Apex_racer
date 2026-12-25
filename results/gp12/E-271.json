@@ -1,0 +1,1346 @@
+{
+  "variant": "E",
+  "seed": 271,
+  "generations": [
+    {
+      "population": [
+        {
+          "weights": [
+            -0.021371909862048157,
+            -0.06453348067553655,
+            -0.2097476451934067
+          ],
+          "metric": [
+            5,
+            6.84688,
+            -762.84
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 50.6,
+              "fraction": 0.42195
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 118.28,
+              "fraction": 1.0003
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 145.12,
+              "fraction": 1.00033
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 161.6,
+              "fraction": 1.00009
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 167.08,
+              "fraction": 1.00027
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 170.76,
+              "fraction": 1.00008
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 178.08,
+              "fraction": 0.94685
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 220.0,
+              "fraction": 0.47808
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.0005139920482694349,
+            0.017086790882871166,
+            -0.0822380295541359
+          ],
+          "metric": [
+            5,
+            6.35243,
+            -659.28
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 44.4,
+              "fraction": 0.42264
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 61.92,
+              "fraction": 0.4812
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 69.88,
+              "fraction": 0.44859
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 101.76,
+              "fraction": 1.00018
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 122.44,
+              "fraction": 1.00041
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 135.72,
+              "fraction": 1.0002
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 139.6,
+              "fraction": 1.00018
+            },
+            "spa": {
+              "legal": true,
+              "seconds": 159.76,
+              "fraction": 1.00009
+            }
+          }
+        },
+        {
+          "weights": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "metric": [
+            2,
+            4.95379,
+            -246.12
+          ],
+          "training": {
+            "spa": {
+              "legal": false,
+              "seconds": 25.88,
+              "fraction": 0.15581
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 29.8,
+              "fraction": 0.29924
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 38.28,
+              "fraction": 0.28407
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 64.16,
+              "fraction": 0.45504
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 93.28,
+              "fraction": 0.84383
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 111.16,
+              "fraction": 0.9158
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 113.44,
+              "fraction": 1.00042
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 132.68,
+              "fraction": 1.00012
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.07102387832952597,
+            0.01044383724533469,
+            -0.05283923477072103
+          ],
+          "metric": [
+            1,
+            4.85191,
+            -132.44
+          ],
+          "training": {
+            "qatar": {
+              "legal": false,
+              "seconds": 39.72,
+              "fraction": 0.28336
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 43.6,
+              "fraction": 0.42282
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 56.160000000000004,
+              "fraction": 0.36749
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 58.52,
+              "fraction": 0.48113
+            },
+            "barcelona": {
+              "legal": false,
+              "seconds": 65.92,
+              "fraction": 0.5553
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 86.68,
+              "fraction": 0.86555
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 120.16,
+              "fraction": 0.87626
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 132.44,
+              "fraction": 1.00006
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.0053286110002835705,
+            -0.052699949803562705,
+            0.008921969996833047
+          ],
+          "metric": [
+            1,
+            4.33374,
+            -112.52
+          ],
+          "training": {
+            "spa": {
+              "legal": false,
+              "seconds": 26.72,
+              "fraction": 0.15831
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 29.68,
+              "fraction": 0.29862
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 38.480000000000004,
+              "fraction": 0.28443
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 56.36,
+              "fraction": 0.37821
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 64.84,
+              "fraction": 0.45512
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 92.60000000000001,
+              "fraction": 0.84354
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 111.68,
+              "fraction": 0.91551
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 112.52,
+              "fraction": 1.00046
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.015247844648948301,
+            0.06422584464214462,
+            -0.004968177599011971
+          ],
+          "metric": [
+            0,
+            3.61903,
+            0
+          ],
+          "training": {
+            "spa": {
+              "legal": false,
+              "seconds": 25.84,
+              "fraction": 0.15598
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 30.44,
+              "fraction": 0.3009
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 33.64,
+              "fraction": 0.21847
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 38.32,
+              "fraction": 0.28367
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 42.24,
+              "fraction": 0.42315
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 64.08,
+              "fraction": 0.4548
+            },
+            "barcelona": {
+              "legal": false,
+              "seconds": 101.64,
+              "fraction": 0.86665
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 112.52,
+              "fraction": 0.91541
+            }
+          }
+        },
+        {
+          "weights": [
+            0.004552958921864557,
+            0.039996170032074944,
+            0.0276240729670129
+          ],
+          "metric": [
+            0,
+            3.11627,
+            0
+          ],
+          "training": {
+            "barcelona": {
+              "legal": false,
+              "seconds": 20.92,
+              "fraction": 0.18743
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 25.6,
+              "fraction": 0.15448
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 29.44,
+              "fraction": 0.2988
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 33.28,
+              "fraction": 0.2175
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 37.92,
+              "fraction": 0.28336
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 62.440000000000005,
+              "fraction": 0.45
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 67.4,
+              "fraction": 0.61051
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 109.72,
+              "fraction": 0.91419
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.00986329934696765,
+            -0.12207542136864764,
+            0.11137488961634062
+          ],
+          "metric": [
+            0,
+            0.84607,
+            0
+          ],
+          "training": {
+            "spa": {
+              "legal": false,
+              "seconds": 9.84,
+              "fraction": 0.04026
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 10.16,
+              "fraction": 0.06027
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 11.08,
+              "fraction": 0.08386
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 11.32,
+              "fraction": 0.07714
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 13.52,
+              "fraction": 0.09872
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 13.64,
+              "fraction": 0.0895
+            },
+            "barcelona": {
+              "legal": false,
+              "seconds": 16.84,
+              "fraction": 0.16185
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 20.88,
+              "fraction": 0.23447
+            }
+          }
+        }
+      ],
+      "seconds": 6.132
+    },
+    {
+      "population": [
+        {
+          "weights": [
+            0.011158737906771268,
+            -0.03758837363361628,
+            -0.04065209812663096
+          ],
+          "metric": [
+            6,
+            7.56081,
+            -743.48
+          ],
+          "training": {
+            "austria": {
+              "legal": true,
+              "seconds": 99.24000000000001,
+              "fraction": 1.00018
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 99.8,
+              "fraction": 0.8607
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 111.44,
+              "fraction": 0.70011
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 116.60000000000001,
+              "fraction": 1.0002
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 127.12,
+              "fraction": 1.0003
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 131.64000000000001,
+              "fraction": 1.00006
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 132.04,
+              "fraction": 1.00049
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 136.84,
+              "fraction": 1.00002
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.015557032490234934,
+            -0.011837064728994096,
+            -0.04517449115724228
+          ],
+          "metric": [
+            6,
+            6.79252,
+            -744.96
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 43.44,
+              "fraction": 0.42332
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 55.800000000000004,
+              "fraction": 0.3692
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 99.28,
+              "fraction": 1.0006
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 117.24000000000001,
+              "fraction": 1.00027
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 127.24000000000001,
+              "fraction": 1.00024
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 131.44,
+              "fraction": 1.00033
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 132.72,
+              "fraction": 1.00044
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 137.04,
+              "fraction": 1.00012
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.00563176353219369,
+            0.011973300961607976,
+            -0.041478055051671694
+          ],
+          "metric": [
+            6,
+            6.7918199999999995,
+            -741.36
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 43.12,
+              "fraction": 0.42315
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 55.28,
+              "fraction": 0.36867
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 98.72,
+              "fraction": 1.00061
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 116.56,
+              "fraction": 1.00046
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 126.88000000000001,
+              "fraction": 1.00015
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 130.76,
+              "fraction": 1.0001
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 132.36,
+              "fraction": 1.00033
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 136.08,
+              "fraction": 1.00044
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.021371909862048157,
+            -0.06453348067553655,
+            -0.2097476451934067
+          ],
+          "metric": [
+            5,
+            6.84688,
+            -762.84
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 50.6,
+              "fraction": 0.42195
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 118.28,
+              "fraction": 1.0003
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 145.12,
+              "fraction": 1.00033
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 161.6,
+              "fraction": 1.00009
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 167.08,
+              "fraction": 1.00027
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 170.76,
+              "fraction": 1.00008
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 178.08,
+              "fraction": 0.94685
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 220.0,
+              "fraction": 0.47808
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.015726163971099223,
+            -0.020787181208304188,
+            -0.09010114671108901
+          ],
+          "metric": [
+            5,
+            6.35279,
+            -665.76
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 45.0,
+              "fraction": 0.42263
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 62.56,
+              "fraction": 0.4814
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 71.12,
+              "fraction": 0.44876
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 103.04,
+              "fraction": 1.00013
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 124.52,
+              "fraction": 1.00013
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 137.84,
+              "fraction": 1.00043
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 139.72,
+              "fraction": 1.0003
+            },
+            "spa": {
+              "legal": true,
+              "seconds": 160.64000000000001,
+              "fraction": 1.00001
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.0007333573595143588,
+            0.06074814443535692,
+            -0.09543164132294459
+          ],
+          "metric": [
+            4,
+            5.865489999999999,
+            -536.64
+          ],
+          "training": {
+            "austria": {
+              "legal": false,
+              "seconds": 30.32,
+              "fraction": 0.29527
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 44.52,
+              "fraction": 0.42238
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 72.24,
+              "fraction": 0.44792
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 120.0,
+              "fraction": 0.69992
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 122.28,
+              "fraction": 1.00012
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 136.04,
+              "fraction": 1.0004
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 136.72,
+              "fraction": 1.00026
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 141.6,
+              "fraction": 1.00028
+            }
+          }
+        },
+        {
+          "weights": [
+            0.0012804824198462917,
+            0.050702905231590795,
+            -0.003657728636284996
+          ],
+          "metric": [
+            1,
+            3.753,
+            -114.04
+          ],
+          "training": {
+            "spa": {
+              "legal": false,
+              "seconds": 25.8,
+              "fraction": 0.15581
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 30.2,
+              "fraction": 0.30015
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 33.76,
+              "fraction": 0.21943
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 38.28,
+              "fraction": 0.28387
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 42.12,
+              "fraction": 0.42316
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 63.96,
+              "fraction": 0.45478
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 112.2,
+              "fraction": 0.9158
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 114.04,
+              "fraction": 1.00046
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.0008339255695514452,
+            -0.08477171368719952,
+            0.036311200755902495
+          ],
+          "metric": [
+            0,
+            2.5515499999999998,
+            0
+          ],
+          "training": {
+            "spa": {
+              "legal": false,
+              "seconds": 10.92,
+              "fraction": 0.04153
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 25.84,
+              "fraction": 0.16732
+            },
+            "austria": {
+              "legal": false,
+              "seconds": 29.2,
+              "fraction": 0.29799
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 33.84,
+              "fraction": 0.25806
+            },
+            "qatar": {
+              "legal": false,
+              "seconds": 38.24,
+              "fraction": 0.28325
+            },
+            "barcelona": {
+              "legal": false,
+              "seconds": 49.6,
+              "fraction": 0.43759
+            },
+            "bahrain": {
+              "legal": false,
+              "seconds": 65.04,
+              "fraction": 0.4541
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 66.88,
+              "fraction": 0.61171
+            }
+          }
+        }
+      ],
+      "seconds": 6.673
+    },
+    {
+      "population": [
+        {
+          "weights": [
+            0.011158737906771268,
+            -0.03758837363361628,
+            -0.04065209812663096
+          ],
+          "metric": [
+            6,
+            7.56081,
+            -743.48
+          ],
+          "training": {
+            "austria": {
+              "legal": true,
+              "seconds": 99.24000000000001,
+              "fraction": 1.00018
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 99.8,
+              "fraction": 0.8607
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 111.44,
+              "fraction": 0.70011
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 116.60000000000001,
+              "fraction": 1.0002
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 127.12,
+              "fraction": 1.0003
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 131.64000000000001,
+              "fraction": 1.00006
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 132.04,
+              "fraction": 1.00049
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 136.84,
+              "fraction": 1.00002
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.003870872971427221,
+            -0.05425786364070185,
+            -0.051048866302622994
+          ],
+          "metric": [
+            6,
+            7.5607500000000005,
+            -752.24
+          ],
+          "training": {
+            "austria": {
+              "legal": true,
+              "seconds": 100.28,
+              "fraction": 1.00052
+            },
+            "mexico": {
+              "legal": false,
+              "seconds": 101.12,
+              "fraction": 0.86058
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 112.56,
+              "fraction": 0.70017
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 118.08,
+              "fraction": 1.00016
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 128.76,
+              "fraction": 1.00017
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 132.92000000000002,
+              "fraction": 1.00034
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 133.6,
+              "fraction": 1.00024
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 138.6,
+              "fraction": 1.00001
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.0058350174265164815,
+            -0.030510794037908164,
+            -0.06342428816790728
+          ],
+          "metric": [
+            6,
+            7.12353,
+            -758.72
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 44.160000000000004,
+              "fraction": 0.42312
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 100.88,
+              "fraction": 1.00058
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 113.2,
+              "fraction": 0.70041
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 119.64,
+              "fraction": 1.00004
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 130.16,
+              "fraction": 1.00015
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 133.8,
+              "fraction": 1.00024
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 134.6,
+              "fraction": 1.00016
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 139.64000000000001,
+              "fraction": 1.00016
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.010871582144697668,
+            -0.016920989174642388,
+            -0.06102268036465669
+          ],
+          "metric": [
+            6,
+            7.12269,
+            -756.6800000000001
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 44.0,
+              "fraction": 0.42319
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 100.52,
+              "fraction": 1.0005
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 112.60000000000001,
+              "fraction": 0.6995
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 119.24000000000001,
+              "fraction": 1.0001
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 129.56,
+              "fraction": 1.00042
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 133.16,
+              "fraction": 1.00052
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 135.12,
+              "fraction": 1.00033
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 139.08,
+              "fraction": 1.00039
+            }
+          }
+        },
+        {
+          "weights": [
+            0.010416496541045305,
+            -0.0142786693420283,
+            -0.054037216959341224
+          ],
+          "metric": [
+            6,
+            6.90424,
+            -776.6800000000001
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 43.68,
+              "fraction": 0.42313
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 58.36,
+              "fraction": 0.48111
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 99.84,
+              "fraction": 1.00013
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 118.24000000000001,
+              "fraction": 1.00039
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 132.16,
+              "fraction": 1.00028
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 133.16,
+              "fraction": 1.00041
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 137.96,
+              "fraction": 1.00027
+            },
+            "spa": {
+              "legal": true,
+              "seconds": 155.32,
+              "fraction": 1.00009
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.020130671926322567,
+            -0.020521528446418108,
+            -0.0456517282846632
+          ],
+          "metric": [
+            6,
+            6.7926,
+            -746.32
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 43.52,
+              "fraction": 0.42328
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 55.96,
+              "fraction": 0.36932
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 99.4,
+              "fraction": 1.00003
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 117.44,
+              "fraction": 1.00006
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 127.56,
+              "fraction": 1.00039
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 131.68,
+              "fraction": 1.0003
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 132.92000000000002,
+              "fraction": 1.00006
+            },
+            "suzuka": {
+              "legal": true,
+              "seconds": 137.32,
+              "fraction": 1.00012
+            }
+          }
+        },
+        {
+          "weights": [
+            -0.03329122192143969,
+            -0.010584842505582701,
+            -0.058820770417132115
+          ],
+          "metric": [
+            5,
+            6.842650000000001,
+            -616.08
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 43.88,
+              "fraction": 0.42295
+            },
+            "spa": {
+              "legal": false,
+              "seconds": 86.2,
+              "fraction": 0.543
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 100.32000000000001,
+              "fraction": 1.0001
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 118.84,
+              "fraction": 1.0003
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 121.12,
+              "fraction": 0.8767
+            },
+            "abudhabi": {
+              "legal": true,
+              "seconds": 129.24,
+              "fraction": 1.00028
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 132.8,
+              "fraction": 1.00006
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 134.88,
+              "fraction": 1.00031
+            }
+          }
+        },
+        {
+          "weights": [
+            0.00448615107622909,
+            -0.0002887877886746087,
+            -0.07181126613506289
+          ],
+          "metric": [
+            5,
+            6.3537099999999995,
+            -651.52
+          ],
+          "training": {
+            "mexico": {
+              "legal": false,
+              "seconds": 44.160000000000004,
+              "fraction": 0.42277
+            },
+            "abudhabi": {
+              "legal": false,
+              "seconds": 60.160000000000004,
+              "fraction": 0.48101
+            },
+            "suzuka": {
+              "legal": false,
+              "seconds": 70.0,
+              "fraction": 0.44993
+            },
+            "austria": {
+              "legal": true,
+              "seconds": 101.12,
+              "fraction": 1.00047
+            },
+            "barcelona": {
+              "legal": true,
+              "seconds": 121.60000000000001,
+              "fraction": 1.00016
+            },
+            "bahrain": {
+              "legal": true,
+              "seconds": 134.6,
+              "fraction": 1.00011
+            },
+            "qatar": {
+              "legal": true,
+              "seconds": 137.0,
+              "fraction": 1.00022
+            },
+            "spa": {
+              "legal": true,
+              "seconds": 157.20000000000002,
+              "fraction": 1.00008
+            }
+          }
+        }
+      ],
+      "seconds": 6.149
+    }
+  ],
+  "finished": true,
+  "validation": {
+    "monza": {
+      "legal": false,
+      "seconds": 15.64,
+      "fraction": 0.11188
+    },
+    "hungary": {
+      "legal": false,
+      "seconds": 44.96,
+      "fraction": 0.40679
+    },
+    "zandvoort": {
+      "legal": true,
+      "seconds": 113.16,
+      "fraction": 1.00018
+    },
+    "silverstone": {
+      "legal": true,
+      "seconds": 138.16,
+      "fraction": 1.00021
+    }
+  },
+  "metric": [
+    2,
+    2.51867,
+    -251.32
+  ],
+  "model": "9e9c0f74fcec71bafc3016f1d9a6224967e6d321eb8475ebbab585a60872e390"
+}

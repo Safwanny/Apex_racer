@@ -1,0 +1,5 @@
+scenario,seed,track,driver,lap,outcome,seconds,progress,max_kmh,spin_s,lock_s,violations,peak_beta_deg,recovery_s,peak_drive_kw,full_power_pct,peak_decel_g,tyre_use_pct,brake_use_pct,error95_m,peak_error_m,plan99_ms,loop99_ms,missed,peak_brake,throttle_pct,near_edge_pct,full_brake_pct,offset95_m
+clean,42,monza,td311,1,off track,117.72,1.0,270.71,0.0,0.0,8,10.89,,350.0,21.645,2.275,49.034,65.688,0.0,0.0,0.91,1.382,0,1.0,22.76,22.49,0.07,5.436
+clean,42,silverstone,td311,1,wall,85.795,0.62379,249.07,0.0,0.92,1,12.37,,350.0,15.152,1.842,59.7,59.469,0.0,0.0,0.881,1.398,0,0.99,15.47,5.31,0.0,5.813
+clean,42,hungary,td311,1,off track,115.92,1.0,238.83,0.0,0.0,6,12.18,,350.0,14.562,2.246,63.171,68.357,0.0,0.0,0.863,1.3,0,1.0,16.25,20.97,0.31,5.971
+clean,42,zandvoort,td311,1,off track,110.76,1.0,253.81,0.0,0.0,3,15.31,,350.0,11.882,1.976,62.475,68.551,0.0,0.0,1.037,1.555,0,0.978,13.86,19.35,0.0,5.29

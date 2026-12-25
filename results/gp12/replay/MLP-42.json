@@ -1,0 +1,128 @@
+{
+  "source": "models/gp12/MLP-42.pt",
+  "model": "1ca8addd25a77e589b0d092711b208852d5e36383420fd75d1c0a5c943407c06",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "MLP-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.401,
+        "gap": "",
+        "steer": 2.0356,
+        "reversals": 0.0,
+        "pedal": 0.5424,
+        "band5": 0.00154,
+        "fast_s": 8.76,
+        "lock_s": 0.695,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "MLP-42",
+          "track": "monza",
+          "at_m": 660,
+          "kmh": 147,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": 3,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "MLP-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.343,
+        "gap": "",
+        "steer": 2.6321,
+        "reversals": 0.0,
+        "pedal": 0.4634,
+        "band5": 0.00083,
+        "fast_s": 3.32,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "MLP-42",
+          "track": "silverstone",
+          "at_m": 315,
+          "kmh": 168,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 14,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "MLP-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 13.573,
+        "gap": "",
+        "steer": 1.8262,
+        "reversals": 0.0,
+        "pedal": 0.5819,
+        "band5": 0.00069,
+        "fast_s": 7.92,
+        "lock_s": 1.14,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "MLP-42",
+          "track": "hungary",
+          "at_m": 595,
+          "kmh": 173,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -18,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "MLP-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.47,
+        "gap": "",
+        "steer": 3.9185,
+        "reversals": 0.0,
+        "pedal": 0.7375,
+        "band5": 0.00016,
+        "fast_s": 1.92,
+        "lock_s": 0.675,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "MLP-42",
+          "track": "zandvoort",
+          "at_m": 233,
+          "kmh": 166,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -21,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

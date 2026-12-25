@@ -1,0 +1,116 @@
+{
+  "source": "models/gp12/SAC-271.pt",
+  "model": "d5635accc887ad6abe4ae8ccbccba4eae7f13ee3a7732cb4c674859d76063842",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "SAC-271",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.168,
+        "gap": "",
+        "steer": 1.6706,
+        "reversals": 0.0,
+        "pedal": 1.2006,
+        "band5": 0.00022,
+        "fast_s": 7.92,
+        "lock_s": 0.795,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "SAC-271",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 76,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "SAC-271",
+          "track": "monza",
+          "at_m": 678,
+          "kmh": 0,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -18,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "SAC-271",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 145.52,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.76066,
+        "steer": 1.157,
+        "reversals": 0.0,
+        "pedal": 0.6803,
+        "band5": 0.00131,
+        "fast_s": 56.48,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "SAC-271",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.689,
+        "gap": "",
+        "steer": 1.3211,
+        "reversals": 0.0,
+        "pedal": 0.6793,
+        "band5": 0.002,
+        "fast_s": 26.44,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "SAC-271",
+          "track": "hungary",
+          "at_m": 2440,
+          "kmh": 87,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 21,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "SAC-271",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 119.6,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 8.64826,
+        "steer": 1.8398,
+        "reversals": 0.0,
+        "pedal": 0.6578,
+        "band5": 0.0003,
+        "fast_s": 30.28,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

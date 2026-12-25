@@ -1,0 +1,106 @@
+{
+  "source": "models/gp12/SAC-42.pt",
+  "model": "8052bc9549bd438d6b69e3d8a01dbaef4c2e487ede6225619819f71c665d61f5",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "SAC-42",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.181,
+        "gap": "",
+        "steer": 1.5807,
+        "reversals": 0.0,
+        "pedal": 1.1384,
+        "band5": 0.00057,
+        "fast_s": 7.92,
+        "lock_s": 0.69,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "SAC-42",
+          "track": "monza",
+          "at_m": 648,
+          "kmh": 75,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -9,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "SAC-42",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 147.36,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 9.12322,
+        "steer": 1.1196,
+        "reversals": 0.0,
+        "pedal": 0.6706,
+        "band5": 0.00186,
+        "fast_s": 55.36,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "SAC-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.679,
+        "gap": "",
+        "steer": 1.2934,
+        "reversals": 0.0,
+        "pedal": 0.6668,
+        "band5": 0.00059,
+        "fast_s": 25.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "SAC-42",
+          "track": "hungary",
+          "at_m": 2439,
+          "kmh": 86,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 20,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "SAC-42",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 121.24,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 10.13808,
+        "steer": 1.9046,
+        "reversals": 0.0,
+        "pedal": 0.6467,
+        "band5": 0.00037,
+        "fast_s": 29.52,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

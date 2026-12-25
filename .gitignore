@@ -1,0 +1,15 @@
+runs/
+*.log
+.runtime/
+__pycache__/
+.pytest_cache/
+*.pyc
+MUJOCO_LOG.TXT
+
+.ruff_cache/
+
+# Local simulator output and diagnostic traces
+results/**/*.npz
+results/**/*.pt
+results/**/loads/
+results/**/*-load.csv

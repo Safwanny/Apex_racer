@@ -1,0 +1,30 @@
+driver,track,at_m,kmh,turn,type,from_marker_m,side
+drive-before,zandvoort,1398,203,6,opposing,79,outside
+il09-frozen,austria,3745,143,9,other bend,59,outside
+il09-frozen,spa,3799,154,,unmatched,,
+online-il09,monza,1870,70,4,opposing,7,inside
+online-il09,hungary,2404,81,7,opposing,-15,inside
+online-ppo08,monza,683,62,2,opposing,-13,inside
+online-ppo08,monza,1891,79,5,opposing,-23,inside
+online-ppo08,monza,1943,87,5,opposing,29,outside
+online-ppo08,hungary,2405,86,7,opposing,-14,inside
+online-ppo09,hungary,2405,80,7,opposing,-14,inside
+online-ppo09,zandvoort,1392,202,6,opposing,73,outside
+ppo-direct,monza,647,77,1,opposing,-10,inside
+ppo-direct,monza,678,14,2,opposing,-18,inside
+ppo-direct,hungary,2440,87,7,opposing,21,outside
+ppo-linked,abudhabi,4259,46,11,opposing,16,inside
+ppo-linked,austin,389,55,1,other bend,28,outside
+ppo-linked,austin,4008,33,15,other bend,-3,inside
+ppo-linked,hockenheim,3414,107,12,opposing,-62,inside
+ppo09-removed,austria,1297,58,3,other bend,8,outside
+sac-direct,monza,647,75,1,opposing,-10,inside
+sac-direct,monza,679,7,2,opposing,-17,inside
+sac-linked,suzuka,2608,33,11,other bend,-23,inside
+sac-linked,abudhabi,4257,45,11,opposing,14,inside
+sac-linked,hockenheim,3415,106,12,opposing,-61,inside
+td3-direct,monza,648,73,1,opposing,-9,inside
+td3-linked,suzuka,2609,33,11,other bend,-22,inside
+td3-linked,abudhabi,4258,45,11,opposing,15,inside
+td3-linked,austin,4006,23,15,other bend,-5,inside
+td3-linked,hockenheim,3415,107,12,opposing,-61,inside

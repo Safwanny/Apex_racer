@@ -1,0 +1,8 @@
+model,rounds,ticks,train_before,train_after,val_before,val_after,old_gap,new_gap,decision
+ppo09,6,1181618,123.622788,123.516596,119.19,119.11,-1.05708,-1.05708,Retained after fast simulation
+attack,11,2172031,123.871139,123.837037,119.69,119.66,-0.80369,-0.80369,Retained after fast simulation
+flow,5,991083,130.74315,130.596592,120.02,120.04,-0.43779,-0.43779,Retained after fast simulation
+il09,5,989230,127.88781,127.88781,119.69,119.69,-0.68907,-0.68907,Retained after fast simulation
+ppo08,12,2371540,131.591801,131.347826,119.56,119.37,-0.70769,-0.70769,Retained after fast simulation
+line,9,1778085,129.043204,128.957819,119.73,119.51,-0.74559,-0.74559,Retained after fast simulation
+linked,7,1382482,124.725688,124.651232,119.63,119.65,-0.79265,-0.79265,Retained after fast simulation

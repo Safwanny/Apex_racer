@@ -1,0 +1,116 @@
+{
+  "source": "models/gp12/E-42.pt",
+  "model": "b71698d44f4204bac6ca05a00c736c2b232f64ecb0c56afb7cdc3b761afbe7a5",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "E-42",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.187,
+        "gap": "",
+        "steer": 1.5773,
+        "reversals": 0.0,
+        "pedal": 1.1968,
+        "band5": 0.00038,
+        "fast_s": 7.96,
+        "lock_s": 0.71,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "E-42",
+          "track": "monza",
+          "at_m": 648,
+          "kmh": 75,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -9,
+          "side": "inside"
+        },
+        {
+          "driver": "E-42",
+          "track": "monza",
+          "at_m": 678,
+          "kmh": 15,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -18,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "E-42",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 144.76,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.19787,
+        "steer": 1.1653,
+        "reversals": 0.0,
+        "pedal": 0.6842,
+        "band5": 0.0005,
+        "fast_s": 57.08,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "E-42",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.682,
+        "gap": "",
+        "steer": 1.3339,
+        "reversals": 0.0,
+        "pedal": 0.699,
+        "band5": 0.00119,
+        "fast_s": 26.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "E-42",
+          "track": "hungary",
+          "at_m": 2439,
+          "kmh": 87,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 20,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "E-42",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 118.88,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.99419,
+        "steer": 1.8934,
+        "reversals": 0.0,
+        "pedal": 0.6711,
+        "band5": 0.0003,
+        "fast_s": 30.52,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

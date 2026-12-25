@@ -1,0 +1,116 @@
+{
+  "source": "models/gp12/TD3-271.pt",
+  "model": "8ef0c7a336e0477881c41285c8f055862bd57a7eff8160b2392f7bf42a7ba63c",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "TD3-271",
+        "track": "monza",
+        "outcome": "stuck",
+        "legal_s": "",
+        "cuts": 2,
+        "progress": 11.193,
+        "gap": "",
+        "steer": 1.6204,
+        "reversals": 0.0,
+        "pedal": 1.2007,
+        "band5": 0.00061,
+        "fast_s": 7.92,
+        "lock_s": 0.83,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3-271",
+          "track": "monza",
+          "at_m": 648,
+          "kmh": 76,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -9,
+          "side": "inside"
+        },
+        {
+          "driver": "TD3-271",
+          "track": "monza",
+          "at_m": 677,
+          "kmh": 13,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -19,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "TD3-271",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 144.64,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.109,
+        "steer": 1.1932,
+        "reversals": 0.0,
+        "pedal": 0.6778,
+        "band5": 0.00065,
+        "fast_s": 57.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "TD3-271",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.72,
+        "gap": "",
+        "steer": 1.3391,
+        "reversals": 0.0,
+        "pedal": 0.6956,
+        "band5": 0.00264,
+        "fast_s": 26.72,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "TD3-271",
+          "track": "hungary",
+          "at_m": 2441,
+          "kmh": 87,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 22,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "TD3-271",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 118.88,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.99419,
+        "steer": 1.9183,
+        "reversals": 0.0,
+        "pedal": 0.6636,
+        "band5": 0.0003,
+        "fast_s": 30.56,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

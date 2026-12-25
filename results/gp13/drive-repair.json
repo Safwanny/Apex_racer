@@ -1,0 +1,346 @@
+{
+  "drive-repair1": {
+    "spec": {
+      "role": "drive",
+      "seed": 42,
+      "params": [
+        0.704330936825252,
+        0.2725834033206828,
+        -0.9334382434079629,
+        -0.2976856821574043,
+        0.024244246634309432,
+        0.03425897822118499,
+        0.44305776215802645,
+        0.06567917009402453,
+        0.10804428403478437,
+        0.06587494050221766
+      ],
+      "fast_relief": 0.75
+    },
+    "stress": {
+      "zandvoort-corner-0.7": [
+        {
+          "model": "drive",
+          "track": "zandvoort",
+          "test": "corner",
+          "impulse": 0.7,
+          "at_m": 1319.39,
+          "lap": 1,
+          "outcome": "off track",
+          "legal_s": "",
+          "cuts": 1,
+          "room": -0.03705,
+          "recovery_s": 2.12,
+          "first_cut_m": 1400
+        }
+      ]
+    }
+  },
+  "drive-repair2": {
+    "spec": {
+      "role": "drive",
+      "seed": 42,
+      "params": [
+        0.704330936825252,
+        0.2725834033206828,
+        -1.4334382434079629,
+        -0.2976856821574043,
+        0.024244246634309432,
+        0.03425897822118499,
+        0.44305776215802645,
+        0.06567917009402453,
+        0.10804428403478437,
+        0.06587494050221766
+      ],
+      "fast_relief": 0.75
+    },
+    "stress": {
+      "zandvoort-corner-0.7": [
+        {
+          "model": "drive",
+          "track": "zandvoort",
+          "test": "corner",
+          "impulse": 0.7,
+          "at_m": 1319.62,
+          "lap": 1,
+          "outcome": "off track",
+          "legal_s": "",
+          "cuts": 1,
+          "room": -0.01557,
+          "recovery_s": 2.08,
+          "first_cut_m": 1402
+        }
+      ]
+    }
+  },
+  "drive-repair3": {
+    "spec": {
+      "role": "drive",
+      "seed": 42,
+      "params": [
+        0.704330936825252,
+        0.2725834033206828,
+        -2.433438243407963,
+        -0.2976856821574043,
+        0.024244246634309432,
+        0.03425897822118499,
+        0.44305776215802645,
+        0.06567917009402453,
+        0.10804428403478437,
+        0.06587494050221766
+      ],
+      "fast_relief": 0.75
+    },
+    "stress": {
+      "zandvoort-corner-0.7": [
+        {
+          "model": "drive",
+          "track": "zandvoort",
+          "test": "corner",
+          "impulse": 0.7,
+          "at_m": 1319.66,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 110.8,
+          "cuts": 0,
+          "room": 0.0142,
+          "recovery_s": 2.0,
+          "first_cut_m": ""
+        }
+      ],
+      "monza-stint-0.0": [
+        {
+          "model": "drive",
+          "track": "monza",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 119.88,
+          "cuts": 0,
+          "room": 0.15504,
+          "recovery_s": "",
+          "first_cut_m": ""
+        },
+        {
+          "model": "drive",
+          "track": "monza",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 2,
+          "outcome": "lap",
+          "legal_s": 114.72,
+          "cuts": 0,
+          "room": 0.15312,
+          "recovery_s": "",
+          "first_cut_m": ""
+        }
+      ],
+      "monza-launch--4.5": [
+        {
+          "model": "drive",
+          "track": "monza",
+          "test": "launch",
+          "impulse": -4.5,
+          "at_m": 112.86,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 120.0,
+          "cuts": 0,
+          "room": 0.14607,
+          "recovery_s": 0.96,
+          "first_cut_m": ""
+        }
+      ],
+      "monza-launch-4.5": [
+        {
+          "model": "drive",
+          "track": "monza",
+          "test": "launch",
+          "impulse": 4.5,
+          "at_m": 112.86,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 120.04,
+          "cuts": 0,
+          "room": 0.15907,
+          "recovery_s": 0.96,
+          "first_cut_m": ""
+        }
+      ],
+      "silverstone-stint-0.0": [
+        {
+          "model": "drive",
+          "track": "silverstone",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 136.36,
+          "cuts": 0,
+          "room": 1.26746,
+          "recovery_s": "",
+          "first_cut_m": ""
+        },
+        {
+          "model": "drive",
+          "track": "silverstone",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 2,
+          "outcome": "lap",
+          "legal_s": 132.72,
+          "cuts": 0,
+          "room": 1.25363,
+          "recovery_s": "",
+          "first_cut_m": ""
+        }
+      ],
+      "silverstone-launch--4.5": [
+        {
+          "model": "drive",
+          "track": "silverstone",
+          "test": "launch",
+          "impulse": -4.5,
+          "at_m": 111.35,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 136.36,
+          "cuts": 0,
+          "room": 1.25533,
+          "recovery_s": 0.96,
+          "first_cut_m": ""
+        }
+      ],
+      "silverstone-launch-4.5": [
+        {
+          "model": "drive",
+          "track": "silverstone",
+          "test": "launch",
+          "impulse": 4.5,
+          "at_m": 111.35,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 136.4,
+          "cuts": 0,
+          "room": 1.24368,
+          "recovery_s": 0.96,
+          "first_cut_m": ""
+        }
+      ],
+      "hungary-stint-0.0": [
+        {
+          "model": "drive",
+          "track": "hungary",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 118.52,
+          "cuts": 0,
+          "room": 0.16282,
+          "recovery_s": "",
+          "first_cut_m": ""
+        },
+        {
+          "model": "drive",
+          "track": "hungary",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 2,
+          "outcome": "lap",
+          "legal_s": 114.28,
+          "cuts": 0,
+          "room": 0.17632,
+          "recovery_s": "",
+          "first_cut_m": ""
+        }
+      ],
+      "hungary-corner--0.7": [
+        {
+          "model": "drive",
+          "track": "hungary",
+          "test": "corner",
+          "impulse": -0.7,
+          "at_m": 2395.56,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 118.48,
+          "cuts": 0,
+          "room": 0.12859,
+          "recovery_s": 0.52,
+          "first_cut_m": ""
+        }
+      ],
+      "hungary-corner-0.7": [
+        {
+          "model": "drive",
+          "track": "hungary",
+          "test": "corner",
+          "impulse": 0.7,
+          "at_m": 2395.56,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 118.48,
+          "cuts": 0,
+          "room": 0.19709,
+          "recovery_s": 0.52,
+          "first_cut_m": ""
+        }
+      ],
+      "zandvoort-stint-0.0": [
+        {
+          "model": "drive",
+          "track": "zandvoort",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 110.84,
+          "cuts": 0,
+          "room": 0.0744,
+          "recovery_s": "",
+          "first_cut_m": ""
+        },
+        {
+          "model": "drive",
+          "track": "zandvoort",
+          "test": "stint",
+          "impulse": 0.0,
+          "at_m": "",
+          "lap": 2,
+          "outcome": "lap",
+          "legal_s": 107.48,
+          "cuts": 0,
+          "room": 0.06651,
+          "recovery_s": "",
+          "first_cut_m": ""
+        }
+      ],
+      "zandvoort-corner--0.7": [
+        {
+          "model": "drive",
+          "track": "zandvoort",
+          "test": "corner",
+          "impulse": -0.7,
+          "at_m": 1319.66,
+          "lap": 1,
+          "outcome": "lap",
+          "legal_s": 111.32,
+          "cuts": 0,
+          "room": 0.50341,
+          "recovery_s": 2.08,
+          "first_cut_m": ""
+        }
+      ]
+    },
+    "gap": 0.6332
+  }
+}

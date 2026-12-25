@@ -1,0 +1,37 @@
+driver,track,outcome,time,violations,steer_deg_s,straight_deg_s,pedal_s,lock_s,spin_s
+ppo08,austria,off track,98.04,2,6.22,3.11,1.8,0.0,0.0
+ppo08,bahrain,lap,130.44,0,5.92,3.82,1.84,0.0,0.0
+ppo08,barcelona,lap,114.96,0,3.78,3.17,1.63,0.0,0.0
+ppo08,suzuka,lap,135.96,0,4.2,3.6,1.69,0.0,0.0
+ppo08,spa,off track,154.64,2,5.71,3.5,1.74,0.0,0.0
+ppo08,mexico,lap,111.28,0,9.34,3.67,1.7,0.0,0.0
+ppo08,abudhabi,lap,125.2,0,6.33,3.38,2.05,0.0,0.0
+ppo08,qatar,lap,131.52,0,3.78,2.97,1.83,0.0,0.0
+ppo08,monza,off track,118.6,4,5.89,4.0,2.01,0.0,0.0
+ppo08,silverstone,lap,136.28,0,6.49,3.73,1.98,0.0,0.0
+ppo08,hungary,off track,118.64,1,5.31,3.84,1.53,0.0,0.0
+ppo08,zandvoort,lap,110.68,0,6.26,3.5,1.84,0.0,0.0
+il08,austria,lap,100.52,0,2.97,1.45,1.24,0.0,0.0
+il08,bahrain,lap,135.84,0,4.02,1.49,1.17,0.0,0.0
+il08,barcelona,lap,119.12,0,2.19,1.18,1.14,0.0,0.0
+il08,suzuka,lap,142.32,0,2.48,1.4,1.38,0.0,0.0
+il08,spa,lap,159.84,0,3.36,1.93,1.4,0.0,0.0
+il08,mexico,lap,115.76,0,4.86,1.79,1.43,0.0,0.0
+il08,abudhabi,lap,132.32,0,3.23,1.43,1.32,0.0,0.0
+il08,qatar,lap,133.72,0,2.46,1.44,1.16,0.0,0.0
+il08,monza,off track,122.88,3,3.53,2.63,1.89,0.0,0.0
+il08,silverstone,lap,142.36,0,3.95,2.57,1.62,0.0,0.0
+il08,hungary,off track,124.24,1,3.46,2.98,1.31,0.0,0.0
+il08,zandvoort,lap,115.96,0,4.28,1.66,1.45,0.0,0.0
+teacher,austria,lap,100.68,0,2.82,0.7,1.56,0.0,0.0
+teacher,bahrain,lap,134.84,0,3.79,0.58,1.81,0.0,0.0
+teacher,barcelona,lap,118.12,0,2.03,0.78,1.72,0.0,0.0
+teacher,suzuka,lap,139.84,0,2.52,0.81,2.0,0.0,0.0
+teacher,spa,lap,159.8,0,3.36,0.94,1.89,0.0,0.0
+teacher,mexico,lap,116.4,0,4.85,0.49,2.37,0.0,0.0
+teacher,abudhabi,lap,131.48,0,2.9,0.56,1.76,0.0,0.0
+teacher,qatar,lap,134.04,0,2.11,0.75,1.92,0.0,0.0
+teacher,monza,lap,121.8,0,2.76,0.61,1.8,0.0,0.0
+teacher,silverstone,lap,141.0,0,3.36,0.64,1.82,0.0,0.0
+teacher,hungary,lap,122.16,0,3.1,0.9,2.08,0.0,0.0
+teacher,zandvoort,lap,116.64,0,3.75,1.15,1.78,0.0,0.0

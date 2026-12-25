@@ -1,0 +1,293 @@
+{
+  "source": "models/gp12/R-271.json",
+  "model": "324d76f0a7d9d6f24f6501bb000e05cf969363367cf8784a57a6336fa48f4af9",
+  "driver": "apex12r",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "R-271",
+        "track": "monza",
+        "outcome": "lap",
+        "legal_s": 118.8,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.30211,
+        "steer": 2.1061,
+        "reversals": 0.02919,
+        "pedal": 1.3273,
+        "band5": 0.01345,
+        "fast_s": 68.8,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "silverstone": {
+      "lap": {
+        "model": "R-271",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 134.72,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.23697,
+        "steer": 1.9614,
+        "reversals": 0.0,
+        "pedal": 1.4334,
+        "band5": 0.00339,
+        "fast_s": 59.24,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "R-271",
+        "track": "hungary",
+        "outcome": "lap",
+        "legal_s": 117.44,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.44083,
+        "steer": 3.75,
+        "reversals": 0.03238,
+        "pedal": 1.4989,
+        "band5": 0.005,
+        "fast_s": 31.32,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "R-271",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 109.6,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.43605,
+        "steer": 5.5844,
+        "reversals": 0.02744,
+        "pedal": 1.32,
+        "band5": 0.00812,
+        "fast_s": 36.8,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "austria": {
+      "lap": {
+        "model": "R-271",
+        "track": "austria",
+        "outcome": "lap",
+        "legal_s": 97.24,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.20525,
+        "steer": 2.1111,
+        "reversals": 0.0,
+        "pedal": 1.2962,
+        "band5": 0.00283,
+        "fast_s": 48.4,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "bahrain": {
+      "lap": {
+        "model": "R-271",
+        "track": "bahrain",
+        "outcome": "lap",
+        "legal_s": 128.32,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.34172,
+        "steer": 2.8135,
+        "reversals": 0.01802,
+        "pedal": 1.3483,
+        "band5": 0.00743,
+        "fast_s": 55.88,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "barcelona": {
+      "lap": {
+        "model": "R-271",
+        "track": "barcelona",
+        "outcome": "lap",
+        "legal_s": 113.4,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.21119,
+        "steer": 3.4199,
+        "reversals": 0.02458,
+        "pedal": 1.384,
+        "band5": 0.0042,
+        "fast_s": 41.08,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "suzuka": {
+      "lap": {
+        "model": "R-271",
+        "track": "suzuka",
+        "outcome": "lap",
+        "legal_s": 135.12,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.44209,
+        "steer": 2.5232,
+        "reversals": 0.01715,
+        "pedal": 1.3641,
+        "band5": 0.00683,
+        "fast_s": 58.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "spa": {
+      "lap": {
+        "model": "R-271",
+        "track": "spa",
+        "outcome": "lap",
+        "legal_s": 153.24,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.41591,
+        "steer": 3.8046,
+        "reversals": 0.0646,
+        "pedal": 1.4456,
+        "band5": 0.01266,
+        "fast_s": 77.8,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "mexico": {
+      "lap": {
+        "model": "R-271",
+        "track": "mexico",
+        "outcome": "lap",
+        "legal_s": 111.44,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.42888,
+        "steer": 1.9046,
+        "reversals": 0.0,
+        "pedal": 1.7138,
+        "band5": 0.00475,
+        "fast_s": 36.96,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "abudhabi": {
+      "lap": {
+        "model": "R-271",
+        "track": "abudhabi",
+        "outcome": "lap",
+        "legal_s": 124.08,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.41734,
+        "steer": 2.0648,
+        "reversals": 0.0,
+        "pedal": 1.406,
+        "band5": 0.00433,
+        "fast_s": 50.84,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "qatar": {
+      "lap": {
+        "model": "R-271",
+        "track": "qatar",
+        "outcome": "lap",
+        "legal_s": 128.56,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.43371,
+        "steer": 2.5314,
+        "reversals": 0.01935,
+        "pedal": 1.4489,
+        "band5": 0.00285,
+        "fast_s": 52.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "austin": {
+      "lap": {
+        "model": "R-271",
+        "track": "austin",
+        "outcome": "lap",
+        "legal_s": 139.76,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.25692,
+        "steer": 1.8347,
+        "reversals": 0.0,
+        "pedal": 1.4876,
+        "band5": 0.00558,
+        "fast_s": 44.32,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "interlagos": {
+      "lap": {
+        "model": "R-271",
+        "track": "interlagos",
+        "outcome": "lap",
+        "legal_s": 103.68,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.42259,
+        "steer": 2.6053,
+        "reversals": 0.0,
+        "pedal": 1.2456,
+        "band5": 0.00398,
+        "fast_s": 38.2,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hockenheim": {
+      "lap": {
+        "model": "R-271",
+        "track": "hockenheim",
+        "outcome": "lap",
+        "legal_s": 110.32,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": -0.50505,
+        "steer": 1.6796,
+        "reversals": 0.0,
+        "pedal": 1.4265,
+        "band5": 0.00261,
+        "fast_s": 42.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

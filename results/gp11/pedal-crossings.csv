@@ -1,0 +1,29 @@
+driver,track,at_m,kmh,turn,type,from_marker_m,side
+il11,monza,648,77,1,opposing,-9,inside
+il11,monza,676,87,1,opposing,19,outside
+il11,monza,717,71,2,opposing,21,outside
+il11,monza,1859,98,4,opposing,-4,inside
+il11,monza,2345,125,6,other bend,71,outside
+il11,monza,2651,126,7,other bend,44,outside
+il11,monza,3854,141,10,opposing,-13,inside
+il11,monza,3909,132,10,opposing,42,outside
+pedal,monza,651,60,1,opposing,-6,inside
+pedal,monza,685,59,2,opposing,-11,inside
+pedal,monza,1859,101,4,opposing,-4,inside
+pedal,monza,2358,128,6,other bend,84,outside
+pedal,monza,2654,122,7,other bend,47,outside
+pedal,monza,3920,137,10,opposing,53,outside
+il11,silverstone,3076,152,,unmatched,,
+il11,silverstone,3645,133,11,opposing,21,outside
+il11,hungary,1360,136,3,other bend,36,outside
+il11,hungary,1781,133,4,other bend,-14,inside
+il11,hungary,2399,97,7,opposing,-20,inside
+il11,hungary,2434,101,7,opposing,15,outside
+il11,hungary,2723,94,9,opposing,-20,outside
+il11,hungary,3124,127,11,other bend,3,outside
+pedal,hungary,2402,97,7,opposing,-17,inside
+pedal,hungary,2434,106,7,opposing,15,outside
+il11,zandvoort,1387,201,6,opposing,68,outside
+il11,zandvoort,2185,84,9,other bend,47,outside
+il11,zandvoort,3470,120,13,other bend,73,outside
+pedal,zandvoort,1400,210,6,opposing,81,outside

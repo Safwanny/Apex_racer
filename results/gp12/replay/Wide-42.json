@@ -1,0 +1,128 @@
+{
+  "source": "models/gp12/Wide-42.pt",
+  "model": "6f13bbed55529beb9de778dfe1aeb37590094e21d15349dae29c970cb1cf0960",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "Wide-42",
+        "track": "monza",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 11.331,
+        "gap": "",
+        "steer": 2.8332,
+        "reversals": 0.0,
+        "pedal": 0.6904,
+        "band5": 0.00026,
+        "fast_s": 9.0,
+        "lock_s": 0.845,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Wide-42",
+          "track": "monza",
+          "at_m": 656,
+          "kmh": 164,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -1,
+          "side": "outside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "Wide-42",
+        "track": "silverstone",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.646,
+        "gap": "",
+        "steer": 2.9586,
+        "reversals": 0.0,
+        "pedal": 0.557,
+        "band5": 0.0003,
+        "fast_s": 3.8,
+        "lock_s": 0.35,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Wide-42",
+          "track": "silverstone",
+          "at_m": 333,
+          "kmh": 142,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": 32,
+          "side": "outside"
+        }
+      ]
+    },
+    "hungary": {
+      "lap": {
+        "model": "Wide-42",
+        "track": "hungary",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 13.497,
+        "gap": "",
+        "steer": 2.0175,
+        "reversals": 0.0,
+        "pedal": 0.6663,
+        "band5": 0.00101,
+        "fast_s": 8.04,
+        "lock_s": 1.23,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Wide-42",
+          "track": "hungary",
+          "at_m": 591,
+          "kmh": 172,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -22,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "Wide-42",
+        "track": "zandvoort",
+        "outcome": "wall",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 5.422,
+        "gap": "",
+        "steer": 3.3989,
+        "reversals": 0.0,
+        "pedal": 0.73,
+        "band5": 0.00029,
+        "fast_s": 2.12,
+        "lock_s": 1.03,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "Wide-42",
+          "track": "zandvoort",
+          "at_m": 231,
+          "kmh": 147,
+          "turn": 1,
+          "type": "other bend",
+          "from_marker_m": -23,
+          "side": "outside"
+        }
+      ]
+    }
+  }
+}

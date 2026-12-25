@@ -1,0 +1,38 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.8301684568866007,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.345608+00:00",
+  "registration": {
+    "geo_id": "bh-2002",
+    "nominal_m": 5412,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Sakhir.csv",
+    "median_alignment_error_m": 1.403,
+    "max_alignment_error_m": 9.265,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_bahrain_grand_prix_-_event_notes_-_circuit_map_v4.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 15,
+    "latitude": 26.032678800013088,
+    "longitude": 50.5105174996762,
+    "length_scale": 1.004349374290863
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10490/6964.png",
+      "sha256": "c7c7ff61333c0a530ff79fcd86a499f5bef927a327da0bd898ecce1681793758"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/10491/6964.png",
+      "sha256": "b4bcd435d569ef369e82235035ae9d314f49a100ae3af54af3ca45968e490545"
+    }
+  ],
+  "raw_min_m": 5.0,
+  "raw_max_m": 28.00025626186447,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 6.7815312741307086,
+  "range_m": 16.9,
+  "max_abs_grade_pct": 3.077318688025458,
+  "note": "Relative terrain before bridge clearance"
+}

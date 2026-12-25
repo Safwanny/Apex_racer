@@ -1,0 +1,126 @@
+{
+  "source": "models/gp12/PrivPPO-271.pt",
+  "model": "81cd83db1e62a14ff14dd158bc51be6429c8c22cc795d0c12c0d6aa045c30d21",
+  "driver": "apex12",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "PrivPPO-271",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 3,
+        "progress": 11.174,
+        "gap": "",
+        "steer": 0.7918,
+        "reversals": 0.0,
+        "pedal": 0.6876,
+        "band5": 0.00095,
+        "fast_s": 68.96,
+        "lock_s": 0.56,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "PrivPPO-271",
+          "track": "monza",
+          "at_m": 647,
+          "kmh": 74,
+          "turn": 1,
+          "type": "opposing",
+          "from_marker_m": -10,
+          "side": "inside"
+        },
+        {
+          "driver": "PrivPPO-271",
+          "track": "monza",
+          "at_m": 679,
+          "kmh": 13,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -17,
+          "side": "inside"
+        },
+        {
+          "driver": "PrivPPO-271",
+          "track": "monza",
+          "at_m": 1857,
+          "kmh": 96,
+          "turn": 4,
+          "type": "opposing",
+          "from_marker_m": -6,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "PrivPPO-271",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 145.8,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 7.96801,
+        "steer": 1.1582,
+        "reversals": 0.0,
+        "pedal": 0.6896,
+        "band5": 0.00093,
+        "fast_s": 56.6,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "PrivPPO-271",
+        "track": "hungary",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 1,
+        "progress": 55.718,
+        "gap": "",
+        "steer": 1.3388,
+        "reversals": 0.0,
+        "pedal": 0.6908,
+        "band5": 0.00062,
+        "fast_s": 26.36,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "PrivPPO-271",
+          "track": "hungary",
+          "at_m": 2441,
+          "kmh": 88,
+          "turn": 7,
+          "type": "opposing",
+          "from_marker_m": 22,
+          "side": "outside"
+        }
+      ]
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "PrivPPO-271",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 120.04,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 9.04797,
+        "steer": 1.857,
+        "reversals": 0.0,
+        "pedal": 0.6701,
+        "band5": 0.00028,
+        "fast_s": 30.16,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}

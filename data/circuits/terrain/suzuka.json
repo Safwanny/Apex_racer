@@ -1,0 +1,38 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.9708234979472333,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.559482+00:00",
+  "registration": {
+    "geo_id": "jp-1962",
+    "nominal_m": 5807,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Suzuka.csv",
+    "median_alignment_error_m": 1.04,
+    "max_alignment_error_m": 4.514,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_japanese_grand_prix_-_event_notes_-_circuit_map_pit_lane_quarantine_and_red_zone.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 18,
+    "latitude": 34.8429013976133,
+    "longitude": 136.54074319649857,
+    "length_scale": 1.0021910315303348
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/14406/6498.png",
+      "sha256": "d0c71c2f8a0fbd085d165dbc77ba43cacea72648bac24504e64fa6cf2b42a843"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/14405/6498.png",
+      "sha256": "a49bdcaa88a8501aede0f9a7efc2dfc4eb644cb3cd4551f153e111e3e51aab93"
+    }
+  ],
+  "raw_min_m": 15.480259174954506,
+  "raw_max_m": 61.92112160484196,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 17.709139638526313,
+  "range_m": 40.4,
+  "max_abs_grade_pct": 7.761437479212587,
+  "note": "Relative terrain before bridge clearance"
+}

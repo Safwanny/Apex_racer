@@ -1,0 +1,42 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.9468802122278968,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.713910+00:00",
+  "registration": {
+    "geo_id": "gb-1948",
+    "nominal_m": 5891,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Silverstone.csv",
+    "median_alignment_error_m": 0.794,
+    "max_alignment_error_m": 6.319,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_british_grand_prix_-_event_notes_-_circuit_map_v2.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 18,
+    "latitude": 52.06916269870905,
+    "longitude": -1.0223558972605449,
+    "length_scale": 1.002189607129122
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8145/5406.png",
+      "sha256": "9dc618f75a0df785812eba89fbaa4bb8c84c93aca6a6b8c361af6f6f9f11ce37"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8146/5406.png",
+      "sha256": "9aae771f3912fd28f616c762fff36e96a80eaa9b4894a09dba81d131190977bd"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/8145/5407.png",
+      "sha256": "7e7e922c7b18dc9b69605af6266c48ebd8a56548ad0556d2cd850072bad29c1e"
+    }
+  ],
+  "raw_min_m": 145.37580652819452,
+  "raw_max_m": 158.06403288763022,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 145.82072223377497,
+  "range_m": 11.3,
+  "max_abs_grade_pct": 1.775151777337048,
+  "note": "Relative terrain before bridge clearance"
+}

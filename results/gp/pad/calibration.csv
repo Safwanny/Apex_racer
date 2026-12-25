@@ -1,0 +1,11 @@
+test,value,unit
+0 to 100 km/h,3.1,s
+0 to 200 km/h,7.4,s
+Speed after 80 s,291.906,km/h
+"100 to 0 km/h, unassisted",28.877,m
+"Time locked, unassisted",1.705,s
+"100 to 0 km/h, ABS reference",24.5,m
+"Time locked, ABS reference",0.0,s
+"Sustained lateral, 60 m skidpad",11.924,m/s²
+Slalom peak lateral,7.612,m/s²
+Combined peak acceleration,16.23,m/s²

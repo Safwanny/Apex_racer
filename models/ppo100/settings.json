@@ -1,0 +1,28 @@
+{
+  "out": "models/ppo100",
+  "driver": "ppo",
+  "steps": 100000000,
+  "explore": 0,
+  "seed": 42,
+  "threads": 3,
+  "envs": 16,
+  "init": "models/ppo06/policy.pt",
+  "all_gp": true,
+  "train_only": true,
+  "training": [
+    "austria",
+    "bahrain",
+    "barcelona",
+    "qatar",
+    "monza",
+    "suzuka",
+    "spa",
+    "silverstone"
+  ],
+  "validation": [],
+  "horizon": 1024,
+  "gamma": 0.998,
+  "gae": 0.99,
+  "chunk": 64,
+  "completed_steps": 100007936
+}

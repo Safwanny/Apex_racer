@@ -1,0 +1,253 @@
+{
+  "model": "5c657fa1779a66093195263470d1cc81c9577a11ddc00070e5328514a23cb7ce",
+  "results": {
+    "monza-stint-0.0": [
+      {
+        "model": "sac",
+        "track": "monza",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 119.16,
+        "cuts": 0,
+        "room": 0.39674,
+        "recovery_s": "",
+        "first_cut_m": ""
+      },
+      {
+        "model": "sac",
+        "track": "monza",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 2,
+        "outcome": "lap",
+        "legal_s": 113.88,
+        "cuts": 0,
+        "room": 0.40095,
+        "recovery_s": "",
+        "first_cut_m": ""
+      }
+    ],
+    "monza-launch--4.5": [
+      {
+        "model": "sac",
+        "track": "monza",
+        "test": "launch",
+        "impulse": -4.5,
+        "at_m": 110.3,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 119.24,
+        "cuts": 0,
+        "room": 0.39506,
+        "recovery_s": 0.96,
+        "first_cut_m": ""
+      }
+    ],
+    "monza-launch-4.5": [
+      {
+        "model": "sac",
+        "track": "monza",
+        "test": "launch",
+        "impulse": 4.5,
+        "at_m": 110.3,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 119.28,
+        "cuts": 0,
+        "room": 0.39886,
+        "recovery_s": 0.96,
+        "first_cut_m": ""
+      }
+    ],
+    "silverstone-stint-0.0": [
+      {
+        "model": "sac",
+        "track": "silverstone",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 134.44,
+        "cuts": 0,
+        "room": 1.11638,
+        "recovery_s": "",
+        "first_cut_m": ""
+      },
+      {
+        "model": "sac",
+        "track": "silverstone",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 2,
+        "outcome": "lap",
+        "legal_s": 130.72,
+        "cuts": 0,
+        "room": 1.09692,
+        "recovery_s": "",
+        "first_cut_m": ""
+      }
+    ],
+    "silverstone-launch--4.5": [
+      {
+        "model": "sac",
+        "track": "silverstone",
+        "test": "launch",
+        "impulse": -4.5,
+        "at_m": 108.58,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 134.56,
+        "cuts": 0,
+        "room": 1.10812,
+        "recovery_s": 0.96,
+        "first_cut_m": ""
+      }
+    ],
+    "silverstone-launch-4.5": [
+      {
+        "model": "sac",
+        "track": "silverstone",
+        "test": "launch",
+        "impulse": 4.5,
+        "at_m": 108.58,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 134.48,
+        "cuts": 0,
+        "room": 1.12141,
+        "recovery_s": 0.96,
+        "first_cut_m": ""
+      }
+    ],
+    "hungary-stint-0.0": [
+      {
+        "model": "sac",
+        "track": "hungary",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 117.28,
+        "cuts": 0,
+        "room": 0.131,
+        "recovery_s": "",
+        "first_cut_m": ""
+      },
+      {
+        "model": "sac",
+        "track": "hungary",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 2,
+        "outcome": "lap",
+        "legal_s": 112.92,
+        "cuts": 0,
+        "room": 0.131,
+        "recovery_s": "",
+        "first_cut_m": ""
+      }
+    ],
+    "hungary-corner--0.7": [
+      {
+        "model": "sac",
+        "track": "hungary",
+        "test": "corner",
+        "impulse": -0.7,
+        "at_m": 2395.14,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 117.28,
+        "cuts": 0,
+        "room": 0.0977,
+        "recovery_s": 0.52,
+        "first_cut_m": ""
+      }
+    ],
+    "hungary-corner-0.7": [
+      {
+        "model": "sac",
+        "track": "hungary",
+        "test": "corner",
+        "impulse": 0.7,
+        "at_m": 2395.14,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 117.28,
+        "cuts": 0,
+        "room": 0.16525,
+        "recovery_s": 0.52,
+        "first_cut_m": ""
+      }
+    ],
+    "zandvoort-stint-0.0": [
+      {
+        "model": "sac",
+        "track": "zandvoort",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 109.32,
+        "cuts": 0,
+        "room": 0.38529,
+        "recovery_s": "",
+        "first_cut_m": ""
+      },
+      {
+        "model": "sac",
+        "track": "zandvoort",
+        "test": "stint",
+        "impulse": 0.0,
+        "at_m": "",
+        "lap": 2,
+        "outcome": "lap",
+        "legal_s": 105.6,
+        "cuts": 0,
+        "room": 0.38772,
+        "recovery_s": "",
+        "first_cut_m": ""
+      }
+    ],
+    "zandvoort-corner--0.7": [
+      {
+        "model": "sac",
+        "track": "zandvoort",
+        "test": "corner",
+        "impulse": -0.7,
+        "at_m": 1320.47,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 109.44,
+        "cuts": 0,
+        "room": 0.29082,
+        "recovery_s": 1.96,
+        "first_cut_m": ""
+      }
+    ],
+    "zandvoort-corner-0.7": [
+      {
+        "model": "sac",
+        "track": "zandvoort",
+        "test": "corner",
+        "impulse": 0.7,
+        "at_m": 1320.47,
+        "lap": 1,
+        "outcome": "lap",
+        "legal_s": 109.28,
+        "cuts": 0,
+        "room": 0.33306,
+        "recovery_s": 1.92,
+        "first_cut_m": ""
+      }
+    ]
+  }
+}

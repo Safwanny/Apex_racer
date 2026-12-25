@@ -1,0 +1,38 @@
+{
+  "range_source": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+  "height_scale": 0.9275501745047285,
+  "provider": "Mapzen Terrain Tiles on AWS",
+  "processed_utc": "2026-12-17T12:58:51.852631+00:00",
+  "registration": {
+    "geo_id": "hu-1986",
+    "nominal_m": 4381,
+    "centre": "TUM",
+    "rotation_rad": 0.0,
+    "widths": "Budapest.csv",
+    "median_alignment_error_m": 0.764,
+    "max_alignment_error_m": 5.163,
+    "start_reference": "https://www.fia.com/system/files/decision-document/2025_hungarian_grand_prix_-_event_notes_-_circuit_map_pit_lane_emergency_exits_map_quarantine_zone_and_red_zones.pdf#page=2",
+    "first_bend": "R",
+    "numbered_turns": 14,
+    "latitude": 47.578864100403614,
+    "longitude": 19.248517000470425,
+    "length_scale": 1.0031665572825972
+  },
+  "tiles": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/9068/5723.png",
+      "sha256": "13a4d7ad337eafe05871b8c8b82894258a5247bccf95cf52cb837d4e75df2894"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/9067/5723.png",
+      "sha256": "8f62e57c889ca1b7a6d462972961c8c8854391338eb70bfd78a17fc3005eb7ea"
+    }
+  ],
+  "raw_min_m": 203.10192458977815,
+  "raw_max_m": 242.6782498316854,
+  "smoothing_sigma_m": 70.0,
+  "datum_offset_m": 203.9883045847992,
+  "range_m": 34.7,
+  "max_abs_grade_pct": 4.96413119354754,
+  "note": "Relative terrain before bridge clearance"
+}

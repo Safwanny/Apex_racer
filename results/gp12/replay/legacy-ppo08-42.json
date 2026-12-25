@@ -1,0 +1,125 @@
+{
+  "source": "models/gp12/legacy-ppo08-42.pt",
+  "model": "771cb739f4b0e03711280f4c02d19c0526a4bae274dbdf969b28ed2e755c1b3a",
+  "driver": "ppo08",
+  "seed": 42,
+  "results": {
+    "monza": {
+      "lap": {
+        "model": "legacy-ppo08-42",
+        "track": "monza",
+        "outcome": "off track",
+        "legal_s": "",
+        "cuts": 4,
+        "progress": 11.816,
+        "gap": "",
+        "steer": 20.2769,
+        "reversals": 5.0,
+        "pedal": 2.5623,
+        "band5": 0.23455,
+        "fast_s": 69.48,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": [
+        {
+          "driver": "legacy-ppo08-42",
+          "track": "monza",
+          "at_m": 685,
+          "kmh": 60,
+          "turn": 2,
+          "type": "opposing",
+          "from_marker_m": -11,
+          "side": "inside"
+        },
+        {
+          "driver": "legacy-ppo08-42",
+          "track": "monza",
+          "at_m": 1894,
+          "kmh": 83,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": -20,
+          "side": "inside"
+        },
+        {
+          "driver": "legacy-ppo08-42",
+          "track": "monza",
+          "at_m": 1945,
+          "kmh": 91,
+          "turn": 5,
+          "type": "opposing",
+          "from_marker_m": 31,
+          "side": "outside"
+        },
+        {
+          "driver": "legacy-ppo08-42",
+          "track": "monza",
+          "at_m": 3675,
+          "kmh": 99,
+          "turn": 8,
+          "type": "opposing",
+          "from_marker_m": 3,
+          "side": "inside"
+        }
+      ]
+    },
+    "silverstone": {
+      "lap": {
+        "model": "legacy-ppo08-42",
+        "track": "silverstone",
+        "outcome": "lap",
+        "legal_s": 136.68,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.21445,
+        "steer": 20.0515,
+        "reversals": 4.45799,
+        "pedal": 2.3215,
+        "band5": 0.40685,
+        "fast_s": 62.72,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "hungary": {
+      "lap": {
+        "model": "legacy-ppo08-42",
+        "track": "hungary",
+        "outcome": "lap",
+        "legal_s": 119.64,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.42421,
+        "steer": 18.6195,
+        "reversals": 4.76017,
+        "pedal": 1.7139,
+        "band5": 0.26882,
+        "fast_s": 27.8,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    },
+    "zandvoort": {
+      "lap": {
+        "model": "legacy-ppo08-42",
+        "track": "zandvoort",
+        "outcome": "lap",
+        "legal_s": 111.2,
+        "cuts": 0,
+        "progress": 100.0,
+        "gap": 1.01744,
+        "steer": 17.297,
+        "reversals": 3.28125,
+        "pedal": 1.9777,
+        "band5": 0.32701,
+        "fast_s": 32.32,
+        "lock_s": 0.0,
+        "spin_s": 0.0
+      },
+      "crossings": []
+    }
+  }
+}
